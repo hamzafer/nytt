@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "The 2027 budget deal between Ap, Sp, SV and Rødt (cheaper kindergarten, lower fuel taxes, cheaper monthly passes, smaller tax cuts) still lacks a majority because MDG hasn't joined. Economists say it gives Norges Bank little help getting inflation down, so rates may stay higher. The final vote is Dec 7.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/4EqyBg/budsjettavtalen-norges-bank-faar-lite-drahjelp"
+          },
+          {
+            "label": "News in English",
+            "url": "https://www.newsinenglish.no/2026/11/25/clilmate-issues-stall-state-budget-pact/"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "A pig barn in Holmestrand burned on Saturday. Several hundred pigs were evacuated, but all of them now have to be put down.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/vestfoldogtelemark/brann-i-holmestrand_-flere-hundre-griser-evakueres-1.18090286"
+          }
+        ]
+      },
+      {
+        "emoji": "⚽",
+        "text": "Eliteserien gold race: Bodø/Glimt crushed KFUM 6–0 and now lead by six points over Viking. Rosenborg coach Freyr Alexandersson looks to be leaving for Swansea City.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nordland/bodo_glimt-kjorte-over-kfum-i-eliteserien_-legger-press-pa-viking-i-gullkampen-1.18090206"
+          },
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/trondelag/freyr-alexandersson-trolig-ferdig-som-rosenborg-trener-_-pa-vei-mot-swansea-city-1.18090217"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🚌",
+        "text": "Oslo will make buses, trams and the T-bane free for all children under 13. Today kids need a ticket from age 6. Nationally, the budget deal aims for monthly passes averaging 499 kr in every county from spring 2027. Oslo's adult pass is already 495 kr.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/sikrer-enda-billigere-manedskort-1533741"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "More Norwegians now spend 40% or more of their income on housing, putting Norway near the top in Europe for housing costs.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/kMJ0QB/hoeye-boligutgifter-norge-i-europa-toppen"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚆",
+        "text": "All trains between Oslo S and Lillestrøm are stopped this morning because of a signal fault at Romeriksporten. This hits Flytoget (FLY1/FLY2), the Gardermoen, Dovre and Kongsvinger lines, L1, R12, R13, R14 and the Stockholm train. Bane Nor gives its next update at 10:00. If you're heading to the airport, check before you go.",
+        "sources": [
+          {
+            "label": "ABC Nyheter",
+            "url": "https://www.abcnyheter.no/nyheter/all-togtrafikk-mellom-oslo-s-og-lillestrom-stanset-etter-signalfeil/1748150"
+          }
+        ]
+      },
+      {
+        "emoji": "🛶",
+        "text": "The new Viking Age Museum on Bygdøy is delayed again, from 2027 to 2028, because new funding means the old part of the museum can be restored too.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/apningen-av-vikingtidsmuseet-utsatt-igjen-1533586"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "❄️",
+        "text": "There's a yellow snow warning for parts of Oslo, Bærum, Asker, Lier, Drammen and Holmestrand from about 11:00 to 21:00 today, so roads could be tricky. Snowdrift on the mountain roads in Southern Norway lasts until around 15:00.",
+        "sources": [
+          {
+            "label": "Yr",
+            "url": "https://www.yr.no/nb/farevarsler"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🦌",
+        "text": "Sámi Christmas market at the Opera: duodji, crafts and Sámi design, 12–18, free entry.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/juovlam-rkanat-oslos-sami-christmas-market-in-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "Handmade in Norway Christmas market at Sentralen (Øvre Slottsgate 3), 12–17, free.",
+        "sources": [
+          {
+            "label": "Utgang",
+            "url": "https://utgang.no/arrangement/julemarked-pa-sentralen-av-handmade-in-norway-2026-11-29"
+          }
+        ]
+      },
+      {
+        "emoji": "🎨",
+        "text": "Grafill's Christmas market (Møllergata 39): prints, comics and ceramics straight from the makers, with gløgg and gingerbread, 12–17, free.",
+        "sources": [
+          {
+            "label": "Grafill",
+            "url": "https://www.grafill.no/grafillshus/kalender/grafills-julemarked-2026"
+          }
+        ]
+      },
+      {
+        "emoji": "🎺",
+        "text": "Christmas fair at Ljan skole with a school band, a kids' workshop and a second-hand winter gear market, 12–17. The tree lighting with a torch parade is at 16:00. Free.",
+        "sources": [
+          {
+            "label": "Aktiv i Oslo",
+            "url": "https://aktivioslo.no/hva-skjer-i-oslo/julemesse-pa-ljan-skole"
+          }
+        ]
+      }
+    ]
+  }
+}
