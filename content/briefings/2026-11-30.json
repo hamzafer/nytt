@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-30",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "Budget crunch: today is the finance committee's deadline on the 2027 state budget, and MDG still hasn't signed the Ap–SV–Sp–Rødt deal. Ap and MDG are still talking, and MDG says it's ready to vote the government down if the budget isn't greener. The big vote is Dec 7.",
+        "sources": [
+          {
+            "label": "Dagbladet",
+            "url": "https://www.dagbladet.no/nyheter/kilder-ap-jobber-intenst-for-flertall/85484147"
+          },
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/ez89dR/mdg-fortsetter-budsjettforhandlingene-med-stoere"
+          }
+        ]
+      },
+      {
+        "emoji": "⛷️",
+        "text": "Johannes Høsflot Klæbo tied Marit Bjørgen's record with 114 cross-country World Cup wins.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/sport/johannes-hosflot-klaebo-tangerte-marit-bjorgen-med-114-verdenscupseirer-1.18090379"
+          }
+        ]
+      },
+      {
+        "emoji": "🧒",
+        "text": "Bufdir and Bufetat will run more thorough background checks on people applying for jobs in state child welfare (barnevern).",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/"
+          }
+        ]
+      },
+      {
+        "emoji": "🗳️",
+        "text": "Spain's right won a clear majority in Sunday's election, and the far-right Vox could enter government for the first time since Spain became a democracy.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/urix/valet-i-spania_-klart-fleirtal-for-hogresida-1.18090489"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "📦",
+        "text": "PostNord raises its prices from Dec 1: parcel lockers and service points go up 3.9%, home delivery 5.8% and Home Small 11%. Worth knowing if you're sending Christmas parcels.",
+        "sources": [
+          {
+            "label": "PostNord",
+            "url": "https://www.postnord.no/nyheter/prisjustering-og-produktendringer-fra-1.-desember-2026"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🔥",
+        "text": "A parked car burned at Økern T-bane station around 03:30 last night. Nobody was in or near the car, and police aren't ruling out arson.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/z0grJb/parkert-bil-brant-ved-oekern-t-banestasjon"
+          }
+        ]
+      },
+      {
+        "emoji": "🌙",
+        "text": "Night T-bane on lines 2 and 3 runs every 30 minutes, about 01:00–04:00, on nights to Sunday until Dec 28. The next big T-bane shutdown is Feb 25–28, 2027.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/nyheter/teste-nattapen-t-bane"
+          },
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/om-oss/prosjekter-og-innovasjon/det-store-t-baneloftet"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🧊",
+        "text": "There's a yellow warning for ice on roads in parts of Østlandet from 04:00 this morning, easing from 11:00. The ice can be hard to see, so leave extra time.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/dJlmEo/gult-farevarsel-for-glatte-veier-paa-oestlandet"
+          }
+        ]
+      },
+      {
+        "emoji": "🌊",
+        "text": "There's a yellow flood warning for Vestlandet and Sørlandet from Monday morning.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/dJllqq/gult-farevarsel-om-flomfare-paa-vestlandet-og-soerlandet-mandag"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎻",
+        "text": "Fat String Sessions: free double bass concert from the Oslo Philharmonic at MusikkRom (Haakon VIIs gate 2), tonight at 19:00 and again Thursday at 17:30. No tickets needed, but seats are first come, first served.",
+        "sources": [
+          {
+            "label": "Oslo-filharmonien",
+            "url": "https://ofo.no/no/konserter/2026-11-30/fat-string-sessions"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Free lunch concert at Sentralen with Fibich, Tuesday Dec 1 at 11:30.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/hva-skjer/kalender/konserter"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland in Spikersuppa is free, open 12–20 Monday to Thursday, with an ice rink, a Ferris wheel and stalls.",
+        "sources": [
+          {
+            "label": "Aktiv i Oslo",
+            "url": "https://aktivioslo.no/hva-skjer-i-oslo/jul-i-vinterland-2"
+          }
+        ]
+      },
+      {
+        "emoji": "🛍️",
+        "text": "Weekend heads-up: Vippa has a free Christmas market Dec 5–6 (12–16), and Norsk Folkemuseum's big market is the same weekend (200 kr, under 18s free).",
+        "sources": [
+          {
+            "label": "Melk & Honning",
+            "url": "https://melkoghonning.no/julemarked-i-oslo"
+          },
+          {
+            "label": "Norsk Folkemuseum",
+            "url": "https://norskfolkemuseum.no/julemarked"
+          }
+        ]
+      }
+    ]
+  }
+}
