@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "sections": {
+    "whats-changing": [
+      {
+        "emoji": "🧾",
+        "text": "Tax lists (skattelistene) for last year go public tomorrow, Dec 2, and 2027 tax cards arrive Dec 15. Log in to Skatteetaten and check that yours is right so you don't pay too much or too little.",
+        "sources": [
+          {
+            "label": "The Local",
+            "url": "https://www.thelocal.no/20261130/key-points-everything-that-changes-about-life-in-norway-in-december-2026"
+          }
+        ]
+      },
+      {
+        "emoji": "⛽",
+        "text": "Sweden's temporary fuel tax cut ends today, so petrol and diesel there get roughly 3 SEK per litre dearer. Filling up across the border may no longer be worth the trip.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
+          }
+        ]
+      },
+      {
+        "emoji": "📦",
+        "text": "Christmas post deadlines: Canada Dec 2, most of Europe (UK, Germany, Spain, France) Dec 9, Nordics Dec 14 and within Norway Dec 16. Vy's new train timetables start Sunday, Dec 13.",
+        "sources": [
+          {
+            "label": "The Local",
+            "url": "https://www.thelocal.no/20261130/key-points-everything-that-changes-about-life-in-norway-in-december-2026"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚧",
+        "text": "A man died in a serious workplace accident at Stovner this morning.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/arbeidsulukke-pa-stovner-1534349"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "📱",
+        "text": "Fraud reports in Oslo are up 33% (5,356 from January to September), and most are digital scams by SMS or email that play on parcels or parking. Police still urge you to report them even though four in five cases nationally are dropped.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/kraftig-okning-i-anmeldelser-av-bedrageri-i-oslo-1534377"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland at Spikersuppa is free to enter, open 12:00–20:00 Monday to Thursday and until 21:00 on Friday, with an ice rink, food stalls and free Christmas shows. You only pay for rides and food.",
+        "sources": [
+          {
+            "label": "Jul i Vinterland",
+            "url": "https://www.julivinterland.no/en/info/opening-hours-of-jul-i-vinterland"
+          }
+        ]
+      },
+      {
+        "emoji": "🏡",
+        "text": "This weekend (Dec 5–6, 10:00–16:00) the Norsk Folkemuseum Christmas market on Bygdøy opens with 100+ stalls, folk dance and short concerts. Adults pay 200 kr, under 18s go free, and a free shuttle runs from Skøyen.",
+        "sources": [
+          {
+            "label": "Norsk Folkemuseum",
+            "url": "https://norskfolkemuseum.no/julemarked"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Over 2,000 Christmas concerts are happening across Norway this advent (listed on julekonsert.no), many of them cheap ones in churches, and you don't need to be religious to go. In Oslo, the choir Oslo Fagottkor is back with its big show \"God jul og fagott nyttår\".",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/hogtid-for-julekonsertar-gjer-oss-klare-til-a-ga-inn-i-jula-1534409"
+          }
+        ]
+      }
+    ]
+  }
+}
