@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "sections": {
+    "whats-changing": [
+      {
+        "emoji": "🔎",
+        "text": "Want to look someone up in the tax lists? Log in at Skatteetaten. Searches aren't anonymous: people can see that you looked them up, you can check who searched you under \"Søkehistorikk\", and you're capped at 500 views a month.",
+        "sources": [
+          {
+            "label": "Skatteetaten",
+            "url": "https://www.skatteetaten.no/skjema/sok-i-skattelistene/"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚲",
+        "text": "From spring, cyclists will be allowed to turn right on red at four Oslo junctions as a trial, including Toftes gate x Schleppegrells gate. Trygg Trafikk fears more pedestrians will get hit.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/her-skal-du-fa-sykle-pa-rodt-lys-1534373"
+          }
+        ]
+      },
+      {
+        "emoji": "🏗️",
+        "text": "Oslobygg, the city's property company, apologised after buying 570 million kr more than allowed under six of its framework agreements, which have now been stopped.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/0vnaEE/oslobygg-beklager-handlet-for-570-millioner-mer-enn-de-skulle"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🥤",
+        "text": "The Monster energy drink recall has been expanded again with 24 more variants, sold by the tray at Gymgrossisten, Bodystore, Fitnessmarket and Proteinfabrikken, and as single cans at gyms. They contain an unapproved additive, so throw them out or return them for a refund.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/utvider-tilbakekalling-av-monster-1.18091261"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🛶",
+        "text": "Tonight: a free beginner winter kayak trip from DNT Friluftshuset at Sørenga, paddling past the Opera and Barcode. Meet at 17:30 and sign up with DNT by 17:00 today; all gear is included.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/yes-peace-join-winter-paddling-trip-from-friluftshuset-at-s-renga"
+          }
+        ]
+      },
+      {
+        "emoji": "🧠",
+        "text": "Free weeknight meetups: quiz at Chateau Neuf tonight at 20:00, a Norwegian language café at Deichman Majorstuen on Thursday at 16:30, and board games at Chateau Neuf on Thursday at 18:00.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🏃",
+        "text": "This weekend: free parkrun 5K at Tøyenparken and Ekebergsletta on Saturday at 09:30, and a free Vinterfest at the Astrup Fearnley Museum on Sunday from 11:00.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "💡",
+        "text": "Sunday from 11:00 to 16:00: James Turrell's underground light works Ganzfeld & Skyspace in Ekebergparken are free, with tours every half hour and no booking needed.",
+        "sources": [
+          {
+            "label": "Utgang",
+            "url": "https://utgang.no/arrangement/sondagsvisninger-i-ganzfeld-skyspace-2026-12-06"
+          }
+        ]
+      }
+    ]
+  }
+}
