@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-03",
+  "sections": {
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "NVE warns that power prices could get \"brutally high\" this winter because reservoirs are low, and it will now require reports from power companies in southern Norway. Worth keeping an eye on your spot-price usage.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/energi-og-klima/i/536L6b/nve-tar-grep-stroemprisene-kan-bli-brutalt-hoeye"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚆",
+        "text": "Vy can't promise full train capacity on Østlandet before the end of the year. Many rush-hour trains still run with one train set instead of two after the Lillestrøm train fire on Oct 25, so expect crowding; some departures get extra buses.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/qOAQbO/vy-kan-ikke-love-full-togkapasitet-paa-oestlandet-i-aar"
+          }
+        ]
+      },
+      {
+        "emoji": "👮",
+        "text": "Police arrested a man who showed an airgun in a shop on Skippergata in central Oslo around 00:30 last night. The man with him, who had a knife, was ordered out of the city centre.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/ezKOzQ/mann-paagrepet-etter-aa-ha-vist-fram-luftpistol-i-skippergata-i-oslo"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🛒",
+        "text": "Power customers: a hack at Bazaarvoice, the company Power uses for review invites, leaked emails and in some cases names, order numbers, amounts, city and postcode. Passwords and payment details weren't affected, but watch out for phishing that mentions a real purchase.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/GPawyJ/power-utsatt-for-dataangrep-kundeopplysninger-paa-avveie"
+          }
+        ]
+      },
+      {
+        "emoji": "📞",
+        "text": "Norwegian phone numbers are being misused to scam air travellers who try to call airline customer service, and Telia is now ending a deal with an Irish telecom over it. Only use the numbers on an airline's official site.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/dokumentar/ikke-ring-disse-numrene-1.18084797"
+          }
+        ]
+      },
+      {
+        "emoji": "🌨️",
+        "text": "Hoping for a white Christmas? MET puts Oslo's chance of snow on Christmas Eve at 43%, and the odds are falling most in the lowlands of southern and eastern Norway.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/wdeK4L/droemmer-du-om-en-hvit-jul-meteorologene-har-daarlige-nyheter"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎮",
+        "text": "Tonight at 18:00: a free panel and big-screen gaming session on Norse mythology in video games at the National Library (grab a free ticket). Also tonight: free board games at Chateau Neuf at 18:00 and a Norwegian language café at Deichman Majorstuen from 16:30.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🏃",
+        "text": "Saturday at 09:30: free parkrun 5K at Tøyenparken and Ekebergsletta. On Sunday, the Astrup Fearnley Museum's Vinterfest has free entry from 11:00, with tours and Christmas card workshops.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "Sunday at 12:00: an alcohol-free \"bath and bonfire\" meetup at the Sognsvann bathing jetty. Bring a towel if you want to dip.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🧶",
+        "text": "Saturday from 11:00: the Oslo Wool Christmas market at Sentralen, with yarn, textiles, ceramics and crafts (60 kr).",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      }
+    ]
+  }
+}
