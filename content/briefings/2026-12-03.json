@@ -1,6 +1,48 @@
 {
   "date": "2026-12-03",
   "sections": {
+    "big-news": [
+      {
+        "emoji": "🕊️",
+        "text": "The Nobel row has gone international: the Financial Times and The New York Times are covering Labour's move to drop Nobel Committee chair Jørgen Watne Frydnes, the first time a sitting chair has been pushed out against his will in the committee's 129 years. Labour has nominated Sturla Stålsett instead.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/KLyGRG/internasjonale-storaviser-skriver-om-nobel-braaket"
+          }
+        ]
+      },
+      {
+        "emoji": "👑",
+        "text": "The journalists behind the book «Epsteins norske nettverk» claim the Palace and the Prime Minister's Office ran a \"cover operation\" to keep Queen Mette-Marit from testifying to the Epstein commission.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/536jmW/beskylder-stoere-og-slottet-for-dekkoperasjon-om-dronning-mette"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "The budget deadlock continues: Labour and MDG are still stuck ahead of Monday's finance debate, when Stortinget votes on next year's budget frames, and the Stortinget presidency is looking at fallback options if there's no deal by New Year.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/g3WzWJ/en-gammel-og-nesten-ubrukt-budsjett-finte-kan-gi-stoere-en-vei-ut"
+          }
+        ]
+      },
+      {
+        "emoji": "🎂",
+        "text": "Prince Sverre Magnus turns 21 today, right in the middle of his exam season in Portugal.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/rampelys/i/wdedvd/prins-sverre-magnus-fyller-21-aar"
+          }
+        ]
+      }
+    ],
     "whats-changing": [
       {
         "emoji": "⚡",
