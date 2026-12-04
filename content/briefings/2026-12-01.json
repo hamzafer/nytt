@@ -1,6 +1,38 @@
 {
   "date": "2026-12-01",
   "sections": {
+    "big-news": [
+      {
+        "emoji": "💸",
+        "text": "Budget standoff continues: Labour's deal with SV, Rødt and Sp still lacks a majority because MDG refuses to back it without bigger climate cuts, even if Støre makes it a confidence vote. Parliament votes in about a week, so it's a new budget or a government crisis before Christmas.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/ap-om-budsjettbraket-vi-har-noen-dager-pa-oss-1534340"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "Norse Atlantic's parent company filed for bankruptcy on Monday, after its Norwegian operating company went bankrupt and all aircraft leases were cancelled. All Norse flights are cancelled and ticket sales have stopped.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/flybransjen-1.12068375"
+          }
+        ]
+      },
+      {
+        "emoji": "🥚",
+        "text": "Norway's biggest-ever bird flu outbreak could mean an egg shortage from the new year: the Norwegian Food Safety Authority ordered 225,000 young hens culled at a farm supplying 15% of the country's laying hens, though that is on hold while the farm's appeal is handled.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/rogaland/fugleinfluensa_-masseavlivning-av-honene-til-salte-kyllingoppdrett-kan-skape-eggmangel-1.18090495"
+          }
+        ]
+      }
+    ],
     "whats-changing": [
       {
         "emoji": "🧾",
