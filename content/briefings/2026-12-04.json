@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-04",
+  "sections": {
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "Power prices spike today: southern Norway (NO2) averages 4.06 kr/kWh before grid fees, the highest daily prices since 2022, and Oslo (NO1) is just under 4 kr. Households are shielded by strømstøtte or Norgespris, but it's a good day to delay heavy laundry or EV charging.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/i/6Pz5x0"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "Housing prices fell 0.8% in November according to Eiendom Norge, but they're still up 2.4% so far this year; autumn dips are normal.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/boligprisene-i-norge-falt-0_8-prosent-i-november_-ifolge-eiendom-norge-1.18092607"
+          }
+        ]
+      },
+      {
+        "emoji": "📦",
+        "text": "Posten's pickup points are overflowing after a record Black Week (5% more parcels than last year). Collect your parcels quickly, expect queues, and note that some parcels may be sent to a pickup point other than your nearest.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/yzRVmr/posten-staar-i-et-pakkekaos-etter-black-week-hyllene-er-helt-fulle"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚆",
+        "text": "Transport minister Kamzy Gunaratnam has given Jernbanedirektoratet until Dec 10 to propose quick fixes for the train shortage on Østlandet. More than 30 train sets have been out of service since the Lillestrøm fire, so rush-hour crowding continues for now.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/6Pzybr/samferdselsministeren-krever-strakstiltak-mot-togmangel-jeg-er-utaalmodig"
+          }
+        ]
+      },
+      {
+        "emoji": "🏥",
+        "text": "Ullevål hospital admits it is breaking the law: about 200 pregnant women entitled to an early week-12 ultrasound aren't getting one because demand in Oslo is higher than expected.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/8P6jb2/for-mange-gravide-i-oslo-ullevaal-sykehus-bryter-loven"
+          }
+        ]
+      },
+      {
+        "emoji": "👮",
+        "text": "Police arrested three people after a robbery in Oslo overnight, and one of them was wearing the victim's jacket.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/4E1VAE/tre-paagrepet-etter-ran-i-oslo-en-hadde-paa-seg-offerets-jakke"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🤧",
+        "text": "The flu epidemic is here: FHI says infections and hospital admissions are rising fast, and covid is climbing too. This season's vaccines are a good match, and it's not too late to get one.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/Xo8Ebo/fhi-om-influensa-smitte-og-innleggelser-oeker-raskt"
+          }
+        ]
+      },
+      {
+        "emoji": "🌧️",
+        "text": "There's an orange warning for 80–110 mm of rain in Salten, Ofoten and Troms today and Saturday, with landslide and flood risk. Check before travelling north this weekend.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/4E1rXG/oransje-farevarsel-i-nordland-og-troms-opp-mot-100-mm-nedboer"
+          }
+        ]
+      },
+      {
+        "emoji": "🔐",
+        "text": "NSM now tells all organisations to start moving to quantum-safe encryption immediately, rather than by 2030, because AI is advancing so fast. It says there's no immediate threat to the encryption in common use today.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/aGPqqM/nsm-advarer-om-rask-ki-utvikling-anbefaler-aa-raskt-innfoere-mer-avansert-kryptering"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🏃",
+        "text": "Saturday at 09:30: free parkrun 5K at Tøyenparken and Ekebergsletta. On Sunday, the Astrup Fearnley Museum's Vinterfest has free entry from 11:00, with tours and Christmas card workshops.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "Sunday at 12:00: an alcohol-free \"bath and bonfire\" meetup at the Sognsvann bathing jetty. At 16:00 there's a free open dance session (Soul Sessions) at Sentralen.",
+        "sources": [
+          {
+            "label": "Hei Oslo",
+            "url": "https://heioslo.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🕯️",
+        "text": "Save the date: on Friday, Dec 11, NRK P3morgen is holding an inclusive Lucia procession for everyone in central Oslo.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/p3-inviterer-til-inkluderende-luciatog-1.18092753"
+          }
+        ]
+      }
+    ]
+  }
+}
