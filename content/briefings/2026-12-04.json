@@ -1,6 +1,38 @@
 {
   "date": "2026-12-04",
   "sections": {
+    "big-news": [
+      {
+        "emoji": "🕊️",
+        "text": "The Nobel row keeps growing: Donald Trump says Labour dropping committee chair Jørgen Watne Frydnes \"proves\" the Nobel Committee is political, and former Shipowners' Association head Sturla Henriksen warns of big damage to its reputation. Labour's Andreas Bjelland Eriksen insists the committee is fully independent.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/nobel-braket-tror-dette-vil-ha-store-negative-konsekvenser-1534842"
+          }
+        ]
+      },
+      {
+        "emoji": "🇬🇧",
+        "text": "Norway and the UK are expanding their defence cooperation, with the aim of being able to \"fight together as one\".",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/bknjvB/norge-og-storbritannia-utvider-forsvarssamarbeidet-kan-kjempe-sammen-som-en"
+          }
+        ]
+      },
+      {
+        "emoji": "🏭",
+        "text": "Kongsberg Gruppen says it has registered more unwanted activity around its factories.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/ARlXgM/kongsberg-gruppen-har-registrert-mer-uoensket-aktivitet-rundt-fabrikkene"
+          }
+        ]
+      }
+    ],
     "whats-changing": [
       {
         "emoji": "⚡",
