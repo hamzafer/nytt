@@ -1,6 +1,48 @@
 {
   "date": "2026-12-02",
   "sections": {
+    "big-news": [
+      {
+        "emoji": "💰",
+        "text": "The 2025 tax lists (skattelistene) went public at 05:00 today. Gustav Magnar Witzøe tops the wealth list for the fifth year in a row with about 35.45 billion kr, and oil fund boss Nicolai Tangen is in the top 15 for wealth, income and tax.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "Budget standoff, 5 days to go: there's still no majority for next year's state budget before the Stortinget vote on Monday, Dec 7, and MDG says it won't back the current deal even if Støre makes it a confidence vote.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/budsjettkaoset-fortsetter-ap-mangler-flertall-1534340"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "The Norwegian Competition Authority is investigating whether SAS and Norwegian weakened competition through public price signalling or illegal information sharing, which could mean higher fares for travellers.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/konkurransetilsynet-gransker-sas-og-norwegian-1534496"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Former Nobel Committee chair Berit Reiss-Andersen warns that Labour's internal fight over removing current chair Jørgen Watne Frydnes could weaken the Peace Prize's independence.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/advarer-mot-a-kaste-lederen-av-nobelkomiteen-1534585"
+          }
+        ]
+      }
+    ],
     "whats-changing": [
       {
         "emoji": "🔎",
