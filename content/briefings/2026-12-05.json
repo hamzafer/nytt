@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-05",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "Budget showdown: the red-green parties still had no deal on the 2027 state budget Friday night and meet again today. Parliament votes Monday, Dec 7, and without a majority the government risks having to step down.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/GPaKrm/budsjettforhandlingene-roedgroenne-partier-moetes-igjen"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Nobel row: Labour (Ap) dropped committee chair Jørgen Watne Frydnes in favour of Sturla Stålsett, and a former Swedish Academy of Sciences secretary general calls it \"serious\" for the committee's independence. Navi Pillay receives the Peace Prize in Oslo on Dec 10.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/nobels-fredspris-1.11291900"
+          }
+        ]
+      },
+      {
+        "emoji": "🦟",
+        "text": "Norway has its first registered case of West Nile fever: a man in his 70s in Agder, infected abroad. FHI says it doesn't spread person to person and is unlikely to establish here, but use mosquito protection when travelling.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/dodelig-myggvirus-registrert-i-norge-for-forste-gang-1.18093191"
+          }
+        ]
+      },
+      {
+        "emoji": "🕌",
+        "text": "The Foreign Ministry has asked Egypt to explain why the group running the Rabita mosque in Oslo was put on Egypt's terror list three weeks ago; the Islamic Federation disputes the decision.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/JnJMKm/ud-vil-vite-hvorfor-egypt-satte-norsk-trossamfunn-paa-terrorliste"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "Power prices in southern Norway topped 7 kr/kWh on Friday afternoon, while the north paid around 23 øre. If you're in Oslo, shift heavy use (laundry, EV charging) to cheaper hours where you can.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/18-ganger-dyrere-strom-i-sor-enn-i-nord-1534935"
+          }
+        ]
+      },
+      {
+        "emoji": "🚌",
+        "text": "Ruter has route changes for buses 110, 300 and 300E from Dec 13, so check your trip if you use those lines.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/aktuelt/drift-og-endringer"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🎄",
+        "text": "Oslo Venstre wants to kick out the Jul i Vinterland market in Spikersuppa, calling its corn dogs, mac and cheese and AI-generated menus \"not worthy of Oslo\" and asking for Norwegian Christmas food instead.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/4E1XG9/oslo-venstre-vil-ta-rotta-paa-jul-i-vinterland-det-er-ikke-oslo-verdig"
+          }
+        ]
+      },
+      {
+        "emoji": "🚔",
+        "text": "Five Danes have been charged with trying to retrieve 50 kg of cocaine from a shipping container in Oslo.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/fem-dansker-tiltalt-forsokte-a-hente-ut-50-kilo-kokain-fra-container-i-oslo-1534912"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🌧️",
+        "text": "Orange and yellow heavy-rain warnings for Nordland and Troms run until 10:00 today, with landslide and flood risk. Heading north? Check conditions first.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/forlenger-farevarsler-i-nord-1534919"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎅",
+        "text": "Norsk Folkemuseum's Christmas market on Bygdøy runs today and tomorrow, 10:00–16:00, with 100+ stalls, folk dancing and free short concerts. Adults pay 200 kr, kids get in free, and there's a free shuttle bus from Skøyen station.",
+        "sources": [
+          {
+            "label": "Norsk Folkemuseum",
+            "url": "https://norskfolkemuseum.no/julemarked"
+          }
+        ]
+      },
+      {
+        "emoji": "🧶",
+        "text": "There's a free indoor Christmas market at Lilleaker Folkets hus today and tomorrow, 11:00–15:00, with a clothes and gift swap, a café and a kids' workshop.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/christmas-market-at-lilleaker-folkets-hus"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Other free options today: Jul i Vinterland in Spikersuppa, the Homansbyen Christmas market, the Vestkanttorvet flea market, and open Storting on Saturdays from 10:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🕯️",
+        "text": "Coming up: NRK P3 is hosting an \"everyone can be Lucia\" Lucia procession on Friday, Dec 11. Meet at the Tiger outside Oslo S at 07:55 and walk to Egertorget at 08:00; crowns and lussekatter are provided.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/p3-inviterer-til-inkluderende-luciatog-1.18092753"
+          }
+        ]
+      }
+    ]
+  }
+}
