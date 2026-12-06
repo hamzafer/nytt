@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-06",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "Budget cliffhanger: Labour (Ap) has a deal with Sp, SV and Rødt, but still lacks MDG's support for a majority. Saturday's talks ended with \"still a big distance\", and Parliament is set to vote Monday, Dec 7, where the government could face a confidence crisis.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/forhandlingene-fortsetter-ingen-som-hviler-na-1535003"
+          }
+        ]
+      },
+      {
+        "emoji": "⚽",
+        "text": "Norway's women crushed Wales at Ullevaal and qualified for next year's World Cup in Brazil.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/sport/i/j3BM2L/norge-klare-for-fotball-vm-i-brasil-2027"
+          }
+        ]
+      },
+      {
+        "emoji": "🔐",
+        "text": "OpenAI and Anthropic have independently found weaknesses in the encryption that protects online services, and US authorities are warning about the consequences.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/ARlBm3/openai-og-anthropic-fant-svakheter-i-krypteringen-som-beskytter-nettjenester"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💰",
+        "text": "What if there's no budget? State payments and tax collection would stop at New Year without one, but Parliament can pass temporary appropriations so the state doesn't run out of money.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/WmOeaa/dette-skjer-uten-et-statsbudsjett"
+          }
+        ]
+      },
+      {
+        "emoji": "⚡",
+        "text": "Power prices in southern Norway are about double what they were this time last year. Shift heavy use like laundry and EV charging to cheaper hours where you can.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/energi-og-klima/i/WmO3bQ/stroemprisen-dobbelt-saa-hoey-som-i-fjor"
+          }
+        ]
+      },
+      {
+        "emoji": "📅",
+        "text": "2026 has 53 weeks, which shakes up week-based schedules: separated parents with alternating weeks and waste-collection rotas may need to adjust.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/ARdlEE/i-aar-har-vi-53-uker-det-faar-noen-pussige-konsekvenser"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚔",
+        "text": "Two people were injured by gunfire at Ila, at the top of Grünerløkka, around 03:30 on Sunday. Injuries aren't life-threatening, and police describe it as a clash between two parties in a conflict, with no danger to others.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/7PKog3/to-personer-skadet-i-skyting-i-oslo-et-oppgjoer-mellom-to-parter-i-en-konflikt"
+          }
+        ]
+      },
+      {
+        "emoji": "🏥",
+        "text": "Three people in their 40s and 50s arrived at Ullevål hospital with stab wounds on Saturday evening; all are out of danger.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/stor-oslo/tre-personer-tok-seg-til-ulleval-sykehus-med-stikkskader-_-alle-utenfor-livsfare-1.18093699"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "👶",
+        "text": "Private kindergartens could strike from Tuesday, Dec 8, if mediation fails by midnight Monday. The first round would take out 321 staff at 26 kindergartens, mainly in Oslo, Haugesund and Sandnes, so parents should check whether theirs is affected.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/oMAPEm/kan-bli-streik-i-barnehager-til-uken-gjoer-en-toeff-og-kjempeviktig-jobb"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Floke's big Christmas market fills all three floors of Kulturhuset (Youngs gate 6) today, 12:00–17:00, with 70 local sellers, workshops, Christmas music and films. Free entry.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/floke-s-big-christmas-market"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "Grefsenkollen's Christmas market runs today, 12:00–16:00, with bonfire pans, twist bread, waffles and hot cocoa, plus the city view. Free.",
+        "sources": [
+          {
+            "label": "Utgang",
+            "url": "https://utgang.no/arrangement/julemarked-pa-grefsenkollen-2026-12-06"
+          }
+        ]
+      },
+      {
+        "emoji": "🎁",
+        "text": "More free markets today: Kruttverket (12:00–17:00), Sæter Torg on Nordstrand (12:00–16:00), Lilleaker Folkets hus (11:00–15:00), Jul i Vinterland in Spikersuppa and Birkelunden market.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      }
+    ]
+  }
+}
