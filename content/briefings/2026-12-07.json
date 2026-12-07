@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "Budget D-day: Ap, Sp, SV and Rødt have a deal on the 2027 state budget, but MDG still hasn't signed on. Overnight talks moved to the Prime Minister's office, and as of early morning there was still no agreement, with Parliament due to start debating the budget at 10:00 today.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/yzRpma/budsjettforhandlingene-fortsetter"
+          }
+        ]
+      },
+      {
+        "emoji": "🗳️",
+        "text": "Why it matters: if the Støre government falls over the budget, it would be Norway's first government crisis of this kind in 26 years. Aftenposten explains what happens next.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/4E1Q96/det-har-skjedd-syv-ganger-siden-1945-dette-er-en-regjeringskrise"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Nobel row: Labour (Ap) dropped Nobel Committee chair Jørgen Watne Frydnes and nominated Sturla Stålsett instead, just before Thursday's Peace Prize ceremony. A former head of the Swedish Academy of Sciences warns it could be \"very serious\" for the committee's credibility.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/hansson-om-nobelbraket_-alvorleg-for-komiteen-1.18092335"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⛽",
+        "text": "Part of the four-party budget deal is a lower diesel tax that Sp pushed for. Whether it actually happens depends on today's vote.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/yzRpma/budsjettforhandlingene-fortsetter"
+          }
+        ]
+      },
+      {
+        "emoji": "💶",
+        "text": "Old Danish banknotes worth billions of kroner are no longer valid. Worth checking that drawer if you have leftover notes from trips to Denmark.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/Ebp2bj/danske-pengesedler-for-flere-milliarder-er-blitt-ugyldige"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚔",
+        "text": "Three people have been charged with attempted murder after the weekend shooting in Oslo. Police describe it as a clash between groups they know of.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/7PKog3/tre-personer-paagrepet-og-siktet-for-drapsforsoek-etter-skyting-i-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🏥",
+        "text": "An internal board document puts the chance of the new Aker hospital going over budget at more than 70%.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/OyQ1gl/styredokument-oekende-sannsynlighet-for-kostnadssprekk-for-nye-oslo-sykehus"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "👶",
+        "text": "Possible kindergarten strike: mediation for private kindergartens (FUS, Velle, Frelsesarmeen) ends at midnight tonight. If there's no deal, around 320 staff at about 26 kindergartens in Oslo, Haugesund, Sandnes, Stavanger and Holmestrand strike from Tuesday.",
+        "sources": [
+          {
+            "label": "Utdanningsforbundet",
+            "url": "https://www.utdanningsforbundet.no/nyheter/2026/fus-her-kan-det-bli-streik-i-private-barnehager"
+          }
+        ]
+      },
+      {
+        "emoji": "🧊",
+        "text": "Three people fell through the ice in different places south of Oslo over the weekend, and police are warning people to stay off it.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/1vBeQG/tre-personer-gjennom-isen-naa-advarer-politiet"
+          }
+        ]
+      },
+      {
+        "emoji": "❄️",
+        "text": "Snow warning: up to 25 cm within 24 hours from Monday morning in parts of Møre og Romsdal, Trøndelag and Nordland. Check before heading north.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/6PzMLL/farevarsel-om-mye-snoe-i-nordland-troendelag-og-moere-og-romsdal"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland in Spikersuppa is free and open daily 12:00–20:00 (until 21:00 on Friday), with an ice rink, a Ferris wheel and food stalls. It runs until January 3.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/event/jul-i-vinterland-christmas-market-in-spikersuppa"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Thursday, Dec 10: free People's Peace Prize Celebration outside the Nobel Peace Center from 11:30. The ceremony is shown on a big screen at 13:00, followed by mini-concerts from Anna of the North and Lars Vaular.",
+        "sources": [
+          {
+            "label": "Nobel Peace Center",
+            "url": "https://www.nobelpeacecenter.org/en/events/people-s-peace-prize-celebration-2026"
+          }
+        ]
+      },
+      {
+        "emoji": "🎻",
+        "text": "Friday, Dec 11 at 18:30: free hour-long classical concert at Voksenåsen with a view over the city. Book a free ticket first.",
+        "sources": [
+          {
+            "label": "Voksenåsen",
+            "url": "https://voksenaasen.no/en/arrangement/fredfull-konsert-pa-toppen-av-oslo-peacefull-concert/"
+          }
+        ]
+      },
+      {
+        "emoji": "🎁",
+        "text": "The Kirkeristen Christmas market is back Dec 11–13 with crafts, design and food. Entry is free, and the KORET choir sings Saturday at 14:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/event/kirkeristen-christmas-market"
+          }
+        ]
+      }
+    ]
+  }
+}
