@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-08",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "The 2027 state budget is passed: Stortinget voted it through at 20:47 Monday, just hours after MDG finally joined Ap, Sp, SV and Rødt in a deal, so the government crisis is off.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/9BOdvr/statsbudsjettet-for-2027-er-vedtatt-i-stortinget"
+          }
+        ]
+      },
+      {
+        "emoji": "🧊",
+        "text": "What MDG got: the \"ice edge\" limit for oil drilling in the Barents Sea moves south, and over 4 billion kroner moves to climate measures, including zero-emission trucks and construction machinery.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/enige-om-et-statsbudsjett-for-2027-1535095"
+          }
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "text": "Stortinget voted for new national abortion guidelines so women get the same rights wherever they live, but the health minister says it may take time.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⛽",
+        "text": "The budget deal cuts diesel by 1.25 kr per litre including VAT in 2027, while petrol stays roughly unchanged. It also funds 499-kr monthly public transport passes that counties can offer, and freezes patient co-payments for health services and medicines.",
+        "sources": [
+          {
+            "label": "ABC Nyheter",
+            "url": "https://www.abcnyheter.no/nyheter/fakta-om-budsjettenigheten-dette-fikk-mdg-inn/1756185"
+          }
+        ]
+      },
+      {
+        "emoji": "🅿️",
+        "text": "Oslo's budget deal (H, V, Frp, KrF) makes resident parking in the inner city cheaper and adds 20 million for new public toilets, plus more for care homes and security guards. Final vote is Wednesday, Dec 9.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/enighet-om-oslo-budsjettet-mer-til-eldre-vektere-og-doer-1534530"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "The Fornebu metro line is asking for 3.6 billion kroner more, raising its cost limit to 34.8 billion. The only big saving would be pausing the Fornebu end station, which it says would hurt T-bane operations. Higher tolls could be one way to pay for it.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/fornebubanen-ber-om-mer-penger-1534776"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "👶",
+        "text": "Kindergarten strike from this morning: mediation broke down overnight, and 26 private kindergartens are affected. Over 300 staff from Fagforbundet, Utdanningsforbundet and Delta have been told to strike.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/lonnsoppgjoret-2026-1.17724823"
+          }
+        ]
+      },
+      {
+        "emoji": "🎅",
+        "text": "Jysk is recalling the \"Larvikit\" Santa decoration after white asbestos was found in the sand inside it. Don't use it if you bought one.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/julehandel-1.12107101"
+          }
+        ]
+      },
+      {
+        "emoji": "🚭",
+        "text": "Customs has seized 607,000 e-cigarettes so far this year. Reminder: bringing in or buying vapes with nicotine or flavours (other than tobacco flavour) is illegal in Norway, including by post.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/z0gyw4/tolletaten-og-helsedirektoratet-advarer-mot-kraftig-oekning-i-beslag-av-vape"
+          }
+        ]
+      },
+      {
+        "emoji": "❄️",
+        "text": "Heading north? There are yellow snow warnings for parts of Møre og Romsdal, Trøndelag and Helgeland (15–25 cm, easing from 13:00), snowdrift on Nordland mountain passes, and orange avalanche danger in Lyngen and Indre Troms.",
+        "sources": [
+          {
+            "label": "Yr",
+            "url": "https://www.yr.no/nb/farevarsler"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎺",
+        "text": "Today at 17:30: free Christmas concert with Tøyen orkester at Xmunchx, with coffee and cakes for sale.",
+        "sources": [
+          {
+            "label": "Duito",
+            "url": "https://duito.net/event/fa5f5411-5b14-41ca-80ac-c3c8a58a4b1a"
+          }
+        ]
+      },
+      {
+        "emoji": "🎹",
+        "text": "Wednesday, Dec 9 at 18:30: free hour-long piano concert at Voksenåsen with a view over Oslo, with Sebastian Egebakken Svenøy playing Beethoven, Grieg and Rachmaninoff.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/yes-peace-peaceful-concert-on-top-of-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Wednesday, Dec 9 at 20:00: Tøyen Trimkor's free winter concert at Sentralen, with Christmas songs, pop and drinking songs (doors at 19:30).",
+        "sources": [
+          {
+            "label": "Sentralen",
+            "url": "https://www.sentralen.no/program/toyen-trimkors-vinterkonsert-2026"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Thursday, Dec 10: free People's Peace Prize Celebration outside the Nobel Peace Center from 11:30, with the ceremony on a big screen at 13:00.",
+        "sources": [
+          {
+            "label": "Nobel Peace Center",
+            "url": "https://www.nobelpeacecenter.org/en/events/people-s-peace-prize-celebration-2026"
+          }
+        ]
+      }
+    ]
+  }
+}
