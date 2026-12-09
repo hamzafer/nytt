@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-09",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "💰",
+        "text": "The 2027 state budget has now been formally passed by Stortinget, after a last-minute deal earlier this week averted a government crisis; opposition leaders called the process a \"circus\".",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/statsbudsjettet-2027-1.18034953"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "This year's Nobel Peace Prize laureate, Navi Pillay, has arrived in Norway; she receives the prize in Oslo on Thursday, Dec 10.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/Qrmblq/fra-potetlager-til-nobel"
+          }
+        ]
+      },
+      {
+        "emoji": "🛢️",
+        "text": "Greenpeace Nordic and ClientEarth say they will sue Equinor to stop all new oil and gas exploration and field development.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/energi-og-klima/i/8P68Gw/greenpeace-vil-saksoeke-equinor"
+          }
+        ]
+      },
+      {
+        "emoji": "👑",
+        "text": "Queen Sonja has a cold and pulled out of Tuesday's palace reception in memory of Princess Astrid.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🛴",
+        "text": "A new appeals court ruling confirms police can confiscate e-scooters from kids under 15 caught riding with a passenger and without a helmet.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/ny-dom-barn-kan-fratas-elsparkesykkel-for-dette-1535018"
+          }
+        ]
+      },
+      {
+        "emoji": "🎁",
+        "text": "A hack at a big gift card supplier means gift cards can't be bought or used at around 130 Scandinavian chains, including Clas Ohlson; check with the store before buying gift cards as Christmas presents.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/gavekortleverandor-hacket-absolutt-verste-tidspunkt-1535314"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "Fornebubanen (the new metro line, now estimated at 34.8 billion kroner) is asking its owners for more money; the only cut that would matter, pausing the Fornebu end station, would save just 1.5–1.8 billion and isn't recommended.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/fornebubanen-ber-om-mer-penger-1534776"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "Oslo's 106-billion-kroner city budget for 2027 is agreed, with more money for elderly care (50 million for nursing home staffing), security guards, public toilets and festivals.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/enighet-om-oslo-budsjettet-mer-til-eldre-vektere-og-doer-1534530"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🧊",
+        "text": "Slippery roads are causing a string of accidents across the country this morning; the traffic centre warns people not to drive as if it were summer. Watch your step on icy pavements too.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/VxqvE3/glatte-veier-gir-en-rekke-trafikkuhell-over-hele-landet"
+          }
+        ]
+      },
+      {
+        "emoji": "🚆",
+        "text": "NRK reports fears of months of packed trains on the Østfold lines, with parts being salvaged from 50-year-old trains to keep the fleet running.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/ostfold/frykter-maneder-med-stappfulle-tog_-_-legg-fra-deg-alt-som-heter-intimsone-1.18092674"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🦙",
+        "text": "Today: a free family Christmas workshop with alpacas, gingerbread baking and gløgg at Sandakerveien 61 in Sagene.",
+        "sources": [
+          {
+            "label": "Belong Events",
+            "url": "https://belong.events/event/gratis-juleverksted-med-alpakkaer-113a4d5e-a602-4623-9a28-f467dacc1f1a"
+          }
+        ]
+      },
+      {
+        "emoji": "📚",
+        "text": "Deichman libraries host free Christmas events all week, like gingerbread baking and reading at Mortensrud today (14–16) and a make-your-own-decorations workshop at Stovner on Saturday (12–14).",
+        "sources": [
+          {
+            "label": "Deichman",
+            "url": "https://deichman.no/aktuelt/jul-p%C3%A5-deichman_6rLef8L7ud"
+          }
+        ]
+      },
+      {
+        "emoji": "🎬",
+        "text": "Saturday 15:30: a free outdoor screening of The Muppet Christmas Carol on Tøyen torg, with free gløgg and gingerbread (postponed if it's windy or rainy).",
+        "sources": [
+          {
+            "label": "Deichman",
+            "url": "https://deichman.no/event/julefilmvisning-p%C3%A5-t%C3%B8yen-torg_407YHuW--E"
+          }
+        ]
+      },
+      {
+        "emoji": "🎨",
+        "text": "Free kids' Christmas workshop at Mathallen this Saturday and Sunday, 12–16, making cards and decorations.",
+        "sources": [
+          {
+            "label": "Mathallen",
+            "url": "https://mathallenoslo.no/hva-skjer/gratis-juleverksted-for-barn/"
+          }
+        ]
+      }
+    ]
+  }
+}
