@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-10",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "Queen Sonja is on sick leave with a cold and will miss today's Nobel Peace Prize ceremony; she's off until Monday 14 Dec and has also cancelled Saturday's Sølvguttene concert.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/1.18095357"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "It's Nobel Day: Navi Pillay receives the Peace Prize in Oslo today, with the ceremony shown on a big screen at Rådhusplassen.",
+        "sources": [
+          {
+            "label": "Nobel Peace Center",
+            "url": "https://www.nobelpeacecenter.org/pressemeldinger/nobeldagene-2026-fredssenterets-presseprogram"
+          }
+        ]
+      },
+      {
+        "emoji": "🏫",
+        "text": "Bullying in Norwegian schools is down for the third year in a row, and more pupils say they enjoy school, per the 2026 Elevundersøkelsen.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/GPaW0V/elevundersoekelsen-mobbetallene-synker-for-tredje-aar-paa-rad"
+          }
+        ]
+      },
+      {
+        "emoji": "🛒",
+        "text": "A nationwide inspection of independent grocery shops found serious breaches, including cash-in-hand pay, unregistered and illegal workers, and suspected exploitation.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/0vKde6/landsomfattende-kontroll-omfattende-lovbrudd-i-kontrollerte-dagligvarebutikker"
+          }
+        ]
+      },
+      {
+        "emoji": "⚡",
+        "text": "Frp wants to open protected rivers and waterways for new hydropower.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/7PK87o/frp-vil-aapne-vernede-vassdrag-oensker-ny-vannkraft"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🐟",
+        "text": "Christmas food is pricier: cod is up around 17–20% in a year and bacon about 15%; fresh November inflation numbers from SSB land today.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/8P6A9Q/julematen-skal-folk-ha-uansett-men-vi-merker-det"
+          }
+        ]
+      },
+      {
+        "emoji": "🚌",
+        "text": "Ruter has route changes on bus lines 110, 300 and 300E from Sunday 13 Dec, so check the app if you ride them.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/aktuelt/drift-og-endringer"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "A broken-down train at Nydalen caused delays on T-bane lines 4 and 5 last night; the next big T-bane shutdown is 25–28 Feb 2027 for signal testing.",
+        "sources": [
+          {
+            "label": "Avisa Oslo",
+            "url": "https://www.ao.no/forsinkelser-pa-flere-av-t-banens-linjer/s/30-128-27570"
+          }
+        ]
+      },
+      {
+        "emoji": "🚨",
+        "text": "A man was possibly seriously injured by a burglar he confronted at his storage unit in Vestli last night; police arrested the suspect.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/1.18095397"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🏔️",
+        "text": "Orange avalanche warning for Trollheimen, Romsdal, Sunnmøre and Indre Fjordane today (and Friday in three areas), so avoid avalanche terrain if you're heading to the mountains.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/JnJmWX/oransje-skredfare-ber-folk-unngaa-skredterreng"
+          }
+        ]
+      },
+      {
+        "emoji": "❄️",
+        "text": "Icy roads: a truck with 25 tonnes of fish overturned on the E6 in Steinkjer, and a yellow snow warning covers parts of Nordvestlandet and Trøndelag until 21:00.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/8P646r/e6-i-troendelag-fisketrailer-har-veltet-paa-glatta"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🔥",
+        "text": "Free Nobel torchlight procession tonight: gather at the Nobel Peace Center at 17:45, then march at 18:15 to the Grand Hotel, where the laureate waves from the balcony (torches handed out free).",
+        "sources": [
+          {
+            "label": "Nobel Peace Center",
+            "url": "https://www.nobelpeacecenter.org/arrangementer/fakkeltog-for-fredsprisen-2026"
+          }
+        ]
+      },
+      {
+        "emoji": "🎤",
+        "text": "The free \"Folkets fredsprisfest\" runs at Rådhusplassen 12:30–18:00, with talks, music and the ceremony on a big screen; Pillay is expected on stage around 14:15.",
+        "sources": [
+          {
+            "label": "Nobel Peace Center",
+            "url": "https://www.nobelpeacecenter.org/pressemeldinger/nobeldagene-2026-fredssenterets-presseprogram"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "Weekend: the free Kirkeristen Christmas market (Dronningens gate 27) is open Fri–Sun with a choir concert Saturday at 14:00, plus a free Christmas concert at Haugerud church on Saturday at 18:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/kirkeristen-christmas-market"
+          }
+        ]
+      }
+    ]
+  }
+}
