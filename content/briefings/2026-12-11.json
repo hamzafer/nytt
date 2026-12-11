@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🕊️",
+        "text": "South African judge Navi Pillay received the Nobel Peace Prize at Oslo City Hall on Thursday, with King Haakon and Crown Princess Ingrid Alexandra attending. In her speech she said she has been \"demonised\" for leading the UN inquiry into the Gaza war, and Israel stayed away from the ceremony.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/navi-pillay-mottar-nobels-fredspris-1535578"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "A huge fire broke out at Trondheim Spektrum, the city's big sports and events arena, around 20:00 Thursday. About 40% of the building is destroyed and the rest has heavy smoke and water damage. No one is reported hurt or missing, and police are investigating the cause.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/trondelag/melding-om-brann-i-trondheim-spektrum-1.18095768"
+          }
+        ]
+      },
+      {
+        "emoji": "📈",
+        "text": "Høyre MP Mahmoud Farahmand admits breaking parliament's rules by not registering shares in at least 12 companies, including Solstad Offshore, which he asked ministers about in 2024. \"I'm throwing myself flat,\" he told E24.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/boers-og-finans/i/Vxqm4J/broet-stortingets-aksjeregler-legger-meg-flat"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🚆",
+        "text": "Emergency fixes for the Eastern Norway train shortage start in late January: R22 Oslo–Mysen–Rakkestad becomes all bus, R12/R13/R14 get shortened with buses on the outer ends, and L1/L2 drop to every 30 minutes outside rush hour. Could last until December 2027, so check your commute line.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/WmOEPQ/innfoerer-strakstiltak-mot-togkaoset"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🏥",
+        "text": "Oslo University Hospital (OUS) plans to cut about 600 full-time positions in 2027 to free money for equipment, IT and buildings, mainly through attrition and less temp staffing. The board votes on the budget on 17 December.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/dagens-medisin-ous-anslar-kutt-pa-600-arsverk-neste-ar-1535640"
+          }
+        ]
+      },
+      {
+        "emoji": "🚇",
+        "text": "No big T-bane shutdown is listed for this weekend. The next almost-full network closure for signal testing is 25–28 February 2027.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/om-oss/prosjekter-og-innovasjon/det-store-t-baneloftet"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎡",
+        "text": "Jul i Vinterland in Spikersuppa is free to enter, with a 45 m Ferris wheel, a skating rink and food stalls. Open today 12–21, Saturday 10–21 and Sunday 10–20.",
+        "sources": [
+          {
+            "label": "Aktiv i Oslo",
+            "url": "https://aktivioslo.no/hva-skjer-i-oslo/jul-i-vinterland-2"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "It's the last weekend of the free Kirkeristen Christmas market by Oslo Cathedral, with crafts, design and food. Fri–Sat 11–18, Sun 12–17, plus a choir concert with KORET on Saturday at 14:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/event/kirkeristen-christmas-market"
+          }
+        ]
+      },
+      {
+        "emoji": "🌲",
+        "text": "Make it a walk in Østmarka: Skullerudstua hosts a free Christmas market with handmade goods on Saturday and Sunday, 11–16, close to bus and T-bane.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/christmas-market-at-skullerudstua"
+          }
+        ]
+      }
+    ]
+  }
+}
