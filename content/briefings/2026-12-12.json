@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-12",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🛡️",
+        "text": "PST, Norway's security police, has taken over the investigation into hacker attacks on the cooling systems of two Norwegian companies.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/1vB1bK/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Trump says Putin has agreed to short ceasefires in Ukraine around Christmas and New Year, and Zelensky has signed on too. Separately, Norway's foreign ministry confirmed that Foreign Minister Espen Barth Eide spoke with Russia's Sergey Lavrov by phone on Friday.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/VxqW0d/putin-har-gaatt-med-paa-vaapenhvile-i-ukraina-rundt-nyttaar-ifoelge-trump"
+          },
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/r8gkxR/ud-bekrefter-barth-eide-og-lavrov-har-snakket-sammen"
+          }
+        ]
+      },
+      {
+        "emoji": "💰",
+        "text": "Finance Minister Jens Stoltenberg says most people now have more money to spend, and he's open to bigger tax cuts next year.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/Xo80vo/stoltenberg-med-julebudskap-de-fleste-har-faatt-mer-aa-rutte-med"
+          }
+        ]
+      },
+      {
+        "emoji": "⛏️",
+        "text": "VG reports that the US ambassador held a secret meeting in Tromsø on Thursday with the owner of an important Norwegian mine, with billions at stake.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/GPadM4/vg-avsloerer-hemmelig-moete-mellom-gruvesjef-og-usas-ambassadoer-i-tromsoe"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🎫",
+        "text": "Cheaper monthly transit passes could arrive from spring 2027. About NOK 1.9 billion is set aside, aiming for an *average* price of NOK 499, but counties set the prices, so some passes may cost more than that. Train commuters and people travelling between counties may not be covered.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/53646X/lover-billigere-maanedskort-men-ikke-samme-pris-til-alle"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🏫",
+        "text": "Oslo kommune will refund families who were billed for AKS (after-school) places they didn't want under this year's new payment scheme. The education agency is now working out who is owed money, so check your AKS invoices if you have kids in Oslo schools.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/OyQ46b/oslo-kommune-betaler-tilbake-aks-regninger-til-foreldre"
+          }
+        ]
+      },
+      {
+        "emoji": "🤰",
+        "text": "Ullevål hasn't had capacity to offer every pregnant woman in Oslo the early ultrasound they're entitled to, so Helse Sør-Øst will pay private clinics to cover it.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/helse-sor-ost-skal-betale-private-for-a-sikre-gravide-i-oslo-tidlig-ultralyd-1.18095721"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🥤",
+        "text": "Mattilsynet (the food safety authority) is recalling several Monster energy drink flavours because they contain L-carnitine L-tartrate, which isn't allowed in energy drinks in Norway. They were sold in shops, kiosks, petrol stations and gyms. This is the third Monster recall in two weeks.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/tilbakekaller-flere-monster-varianter-1.18095656"
+          }
+        ]
+      },
+      {
+        "emoji": "🦠",
+        "text": "FHI warns that a new, more contagious Covid variant (PJ.2.1) is spreading, and hospital admissions are climbing fast just as flu season begins. It isn't more severe, but it can be dangerous for older people.",
+        "sources": [
+          {
+            "label": "News in English",
+            "url": "https://www.newsinenglish.no/2026/12/09/corona-virus-infection-spreads/"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "If you fly Ryanair: a breach at one of its service providers exposed personal data for about 500,000 passengers.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/wde76d/ryanair-data-om-en-halv-million-passasjerer-paa-avveie"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland, the Christmas market in Spikersuppa on Karl Johan, is open today and free to enter. Other free markets today: Homansbyen (Aanerud Bakeri), Syverstad gård, Kirkeristen and Skullerudstua.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "Free Saturday ideas: open Storting tours from 10:00, and \"Build a Christmas village!\" at the National Museum – Architecture from 10:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🎅",
+        "text": "The Christmas Fair at Norsk Folkemuseum is on this weekend too, if you want a bigger outing.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/en/whats-on/christmas/christmas-events/"
+          }
+        ]
+      },
+      {
+        "emoji": "🕯️",
+        "text": "Tomorrow (13 Dec) is Santa Lucia Day: expect candlelit processions with kids and saffron lussekatter buns in bakeries.",
+        "sources": [
+          {
+            "label": "The Local",
+            "url": "https://www.thelocal.no/20211213/how-does-norway-celebrate-santa-lucia-day"
+          }
+        ]
+      }
+    ]
+  }
+}
