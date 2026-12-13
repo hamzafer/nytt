@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-13",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏛️",
+        "text": "Energy minister Terje Aasland is taking over the controversial Fosen wind-farm case, and Vedum warns of lawsuits and noise ahead.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/EbpOlK/fosen-saken-terje-aasland-overtar-ansvaret"
+          }
+        ]
+      },
+      {
+        "emoji": "🔐",
+        "text": "PST, the security police, has taken over the cases about hacker attacks on the cooling systems of two Norwegian companies.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/1vB1bK/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "The big fire at Trondheim Spektrum is under control, but the fire service estimates about 40% of the building was destroyed.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/trondelag/storbrannen-i-trondheim-spektrum-_-skal-vaere-kontroll-pa-brannen-1.18095912"
+          }
+        ]
+      },
+      {
+        "emoji": "🤾",
+        "text": "Henny Reistad starred as Norway beat Denmark at the handball EM, and Norway is all but through to the semifinal.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/sport/i/vkAvXl/reistad-show-senket-danmark-julestjernen"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "Grid rent (nettleie) goes up on 1 January: +13% for Elvia customers (Oslo area) and +30% for BKK customers. Norgespris doesn't cover it, so expect a higher power bill.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/kMRzd6/over-nyttaar-stiger-nettleien-kraftig"
+          }
+        ]
+      },
+      {
+        "emoji": "🚆",
+        "text": "Starting 25 January 2027, trains from Askim, Mysen and Rakkestad to Oslo become bus-for-train, and Kongsberg, Dal and Kongsvinger lose trains on parts of the route, at least until summer.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/ostfold/togkaoset-pa-ostlandet_-innstiller-flere-togstrekninger-frem-til-sommeren-1.18095704"
+          }
+        ]
+      },
+      {
+        "emoji": "🏦",
+        "text": "Norges Bank makes its last interest rate decision of the year next week, and new figures suggest it could be a full year without a rate cut.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/g3WbXB/glem-rentekutt-til-jul-men-hva-med-neste-aar-neste-uke-kommer-sentralbanksjef-ida-wolden-bache-med-aarets-siste-rentebeslutning"
+          }
+        ]
+      },
+      {
+        "emoji": "💸",
+        "text": "Finance minister Stoltenberg is open to bigger tax cuts next year.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/Xo80vo/stoltenberg-med-julebudskap-de-fleste-har-faatt-mer-aa-rutte-med"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "On Saturday a car went through a fence and onto the T-bane track at Ris station, and police suspect drunk driving. The T-bane was stopped, the car was removed by about 14:55, and Sporveien started repairs.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/9BOjz9/bil-kjoerte-ut-i-sporet-til-t-banen-i-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🤰",
+        "text": "Ullevål hasn't had capacity to give every pregnant woman in Oslo the early ultrasound she's entitled to, so Helse Sør-Øst will pay private clinics to do it.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/helse-sor-ost-skal-betale-private-for-a-sikre-gravide-i-oslo-tidlig-ultralyd-1.18095721"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🥤",
+        "text": "Mattilsynet is recalling several Monster energy drink variants because of their L-carnitine-L-tartrate content, so check your fridge.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/tilbakekaller-flere-monster-varianter-1.18095656"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland, the Christmas market at Spikersuppa, opens at 10:00 today, and entry is free.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🧺",
+        "text": "Sunday markets: Bondens marked in Birkelunden on Grünerløkka and Søndagsmarkedet in Ingens gate both start at 12:00 and are free.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🎅",
+        "text": "More free Christmas markets today: Grefsenkollen, Skullerudstua (11:00) and Kirkeristen (12:00), plus the free photo exhibition \"Det vi skylder hverandre\" at Fotografiens Hus.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      }
+    ]
+  }
+}
