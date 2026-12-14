@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-14",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🇺🇦",
+        "text": "Ukraine isn't invited to the G20 summit in Florida, and Zelenskyj says he's counting on Norway to speak for Ukrainians there.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "Foreign minister Espen Barth Eide sees encouraging signals from Israel's new government and has been invited to visit Israel.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/1v7PeM/barth-eide-opploeftende-signaler-fra-israels-nye-regjering"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "A Widerøe flight from Sandefjord to Bergen had smoke in the cabin on Sunday evening. All 59 people on board were taken to Haukeland, and Flesland was closed to air traffic for a while.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/nLwR1m/59-personer-til-sykehus-etter-roeykutvikling-paa-wideroee-fly"
+          }
+        ]
+      },
+      {
+        "emoji": "⚽",
+        "text": "Bodø/Glimt held off Viking to win their fifth Eliteserien title.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/sport/eliteserien-2026_-bodo_glimt-seriemestre-igjen-1.18096510"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "Grid rent (nettleie) is going up from next year, about 20 to 200 kr more a month depending on where you live. NVE expects it to rise by up to 70% by 2034, so budget for higher power bills.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956"
+          }
+        ]
+      },
+      {
+        "emoji": "💱",
+        "text": "The krone has fallen noticeably, especially against the dollar, so US purchases and trips are getting pricier.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/boers-og-finans/i/xJ31J8/markant-kronefall-er-litt-saarbar"
+          }
+        ]
+      },
+      {
+        "emoji": "🏦",
+        "text": "Before Norges Bank's next rate decision, one rate strategist expects the rate to stay put, though a hike isn't \"completely impossible\".",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/BrlAK9/om-renteheving-helt-helt-umulig-er-det-ikke"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "📦",
+        "text": "Posten pickup points in Oslo are full, so some parcels get sent to other points \"nearby\", and some people face a 45-minute trip to collect them. Check your pickup location before you go.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/QrmVdR/45-minutters-reise-gjennom-oslo-for-aa-hente-pakke"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "A new report finds that a healthcare worker and a carpenter together can afford only one in five Oslo homes.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/g378z5/regnestykket-for-bolig-oslo-oppriktig-bekymret"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🧒",
+        "text": "The private kindergarten strike escalates today: 648 staff at 56 kindergartens are now out, and more kindergartens have to close. The first round hit Oslo, and today's adds Lillestrøm, Stord, Kristiansand and Trondheim.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/QrxRXx/streiken-trappes-opp-i-dag-flere-barnehager-maa-stenge"
+          }
+        ]
+      },
+      {
+        "emoji": "🌧️",
+        "text": "The Christmas forecast shifts from frost to rain and above-zero temperatures, which can make roads and pavements especially slippery.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/r8gvjR/slik-blir-julevaeret"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "The Jul i Vinterland Christmas market in Spikersuppa is open from 12:00 today, and it's free.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/hva-skjer/jul/julearrangementer"
+          }
+        ]
+      },
+      {
+        "emoji": "🖼️",
+        "text": "MUNCH has free guided tours today at 13:00 and 14:30.",
+        "sources": [
+          {
+            "label": "Utgang",
+            "url": "https://utgang.no/oslo/denne-uka"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Oslo Global Choir's Christmas concert is at Sentralen tonight at 19:30. Utgang lists 81 free events in Oslo this week.",
+        "sources": [
+          {
+            "label": "Utgang",
+            "url": "https://utgang.no/oslo/denne-uka"
+          }
+        ]
+      }
+    ]
+  }
+}
