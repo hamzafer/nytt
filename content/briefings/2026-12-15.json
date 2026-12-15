@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-15",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🇺🇸",
+        "text": "PM Jonas Gahr Støre became the first Norwegian prime minister inside Trump's Mar-a-Lago, attending a lavish dinner around the G20 summit.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/vkOAy4/g20-moete-jonas-gahr-stoere-til-middag-med-trump"
+          }
+        ]
+      },
+      {
+        "emoji": "🕊️",
+        "text": "At the G20, Putin insisted the Ukraine war is \"not an invasion\"; Støre called that plainly wrong, and also said Russia is open to Norway chairing the OSCE.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/3B6Jnd/stoere-russland-aapne-for-norsk-formannskap-i-osse"
+          }
+        ]
+      },
+      {
+        "emoji": "👑",
+        "text": "The Royal House says Queen Sonja keeps an apartment at the Palace after the change of throne, while King Haakon takes over several other private residences.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/z0rGKb/kongehuset-dronning-sonja-beholder-leilighet-paa-slottet-etter-tronskiftet"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "The government is sending out for consultation two proposals to ban refugees without jobs from moving municipality for up to ten years.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/Vx1RmV/regjeringen-vil-ha-flytteforbud-for-flyktninger-uten-jobb"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "📈",
+        "text": "Statistics Norway (SSB) thinks the interest-rate peak is reached but expects no rate cut before autumn 2027, so budget for today's mortgage rates a while longer.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637"
+          }
+        ]
+      },
+      {
+        "emoji": "⚡",
+        "text": "The energy regulator RME expects grid fees (nettleie) to rise up to 70% from 2026 to 2034; from next year households may pay roughly 20 to 200 kr more a month depending on where they live.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956"
+          }
+        ]
+      },
+      {
+        "emoji": "🎁",
+        "text": "Gift cards are still broken at several chains (Clas Ohlson, Norli) after a hack at supplier Retain24; Forbrukerrådet says you can demand a refund and suggests giving cash this Christmas.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter"
+          }
+        ]
+      },
+      {
+        "emoji": "💱",
+        "text": "The krone has weakened: a US dollar now costs about 10 kroner, which makes US shopping and travel pricier.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/boers-og-finans/i/r8Wp03/naa-koster-dollaren-10-kroner"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚆",
+        "text": "The commuter train crunch around Oslo S–Lillestrøm is getting worse: 15 train sets are still out after an October fire and new trains are delayed indefinitely, yet 23 sets in the area aren't available to commuters.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/R193bO/mens-pendlere-fortviler-kjoerer-andre-tog-samme-strekning-med-mange-ledige-seter-vil-gi-en-betydelig-avlastning"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "Ruter's Christmas timetable: Saturday service on Dec 24 until 16:00 then thinner, Sunday service Dec 25–26, and Dec 28–30 T-bane line 1 runs only Frognerseteren–Helsfyr.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/praktisk-informasjon/juleruter"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "👶",
+        "text": "The private kindergarten strike over pensions has escalated: 648 staff in 52 private kindergartens are now out, and the parties haven't talked since it began on Dec 8.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/AR32qq/barnehagestreiken-trappes-opp-maks-daarlig-timing"
+          }
+        ]
+      },
+      {
+        "emoji": "🔐",
+        "text": "Kondomeriet was hit by a data breach and customer information has leaked; watch out for phishing if you're a customer.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/Oy3QoO/kondomeriet-utsatt-for-datainnbrudd-kundeopplysninger-paa-avveie"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎅",
+        "text": "Today, free: the Jul i Vinterland Christmas market at Spikersuppa (from 12:00), and \"Build a Christmas town\" for families at the National Museum – Architecture (from 10:00).",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🪐",
+        "text": "Free this evening: guided tours of the Planetsletta solar-system walk from Fysikkbygningen at 17:00, or embroidery for all at Deichman Bjørvika at 17:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      }
+    ]
+  }
+}
