@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-16",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🕯️",
+        "text": "Frp local politician Leif Tore Haukås (62) was found killed in Sveio, two days after being reported missing. A man in his 40s has been remanded in custody for four weeks.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/6Pk6LL/leif-tore-haukaas-62-ble-drept-i-sveio"
+          }
+        ]
+      },
+      {
+        "emoji": "📊",
+        "text": "Labour (Ap) dropped below 20% in a new poll, while Frp hit record-high support.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/Br3Wy7/ap-under-20-prosent-i-ny-meningsmaaling"
+          }
+        ]
+      },
+      {
+        "emoji": "👑",
+        "text": "The King cancelled his Christmas visit to Radiumhospitalet because of cold symptoms, so Prince Sverre Magnus and Crown Princess Ingrid Alexandra went instead.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/GPQ3wl/kongen-avlyser-julebesoek-paa-radiumhospitalet-har-forkjoelelsessymptomer"
+          }
+        ]
+      },
+      {
+        "emoji": "🇺🇦",
+        "text": "Zelenskyj says he's willing to step down and not run again if that ends the war. Ukraine also wasn't mentioned in the G20 final statement.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/0v4Q2o/zelenskyj-villig-til-aa-gaa-av-for-aa-faa-slutt-paa-krigen"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "A proposal to freeze grid rent (nettleie) didn't get a majority in Stortinget, so it goes up from Jan 1, about 13% on average nationally. That hits your power bill even if you're on norgespris, so budget for it.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/9BEzBr/prisfrys-paa-nettleie-fikk-ikke-flertall-paa-stortinget-kan-ha-uante-konsekvenser"
+          }
+        ]
+      },
+      {
+        "emoji": "🕐",
+        "text": "The government won't write into law a right to overtime pay from the first extra hour for part-time workers. New figures say the change could cost businesses up to 15 billion kroner a year.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/aGWwrd/vil-ikke-lovfeste-rett-til-overtid-for-deltidsansatte"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🏗️",
+        "text": "The planning office backs the plan for a whole new neighbourhood on the NRK site at Marienlyst, with around 1,250 homes. NRK moves out in 2029.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/vkOO8p/nrk-tomten-paa-marienlyst-faar-groent-lys-for-1250-boliger"
+          }
+        ]
+      },
+      {
+        "emoji": "🚆",
+        "text": "People are fainting on packed trains along the Østfold line, but Jernbanedirektoratet turned down an offer of help from the Swedish operator Snälltåget.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/qORWLE/folk-besvimer-paa-stappfulle-tog-men-jernbanedirektoratet-sier-nei-til-svensk-tilbud-om-hjelp"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🤒",
+        "text": "FHI now expects the flu to peak before Christmas, with 700–800 hospital admissions in the peak week. This season's vaccine matches the virus well, so it's not too late to get one.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/AR3PvE/fhi-forventer-influensatopp-foer-jul"
+          }
+        ]
+      },
+      {
+        "emoji": "🔐",
+        "text": "Datatilsynet got about ten times the usual number of data breach reports in November. Watch for scam calls, texts and emails using leaked details.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/pMppeV/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🧘",
+        "text": "Free \"Yes Peace!\" morning yoga in English at the Nobel Peace Center, 07:30.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "📷",
+        "text": "The photo exhibition \"Det vi skylder hverandre\" at Fotografiens Hus (from 12:00), with Jul i Vinterland at Spikersuppa open from 12:00 too.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "A free Christmas market at Møllergata school from 15:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      }
+    ]
+  }
+}
