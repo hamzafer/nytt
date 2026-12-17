@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-17",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "📊",
+        "text": "The Progress Party (FrP) hit a record in a new poll, with well over a third of voters backing it, while Labour slipped below 20%.",
+        "sources": [
+          {
+            "label": "The Local",
+            "url": "https://www.thelocal.no/20261216/norways-progress-party-wins-record-backing-in-new-poll"
+          }
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "text": "The man charged in the killing of FrP local politician Leif Tore Haukås (62) in Sveio has told police he carried out the killing.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/oM6KzV/sveio-siktede-har-vaert-i-avhoer"
+          }
+        ]
+      },
+      {
+        "emoji": "🛂",
+        "text": "Over 30 skilled workers, researchers and spouses urged the government to keep the six-year route to citizenship in responses to its proposal for stricter rules.",
+        "sources": [
+          {
+            "label": "The Local",
+            "url": "https://www.thelocal.no/20261216/a-step-backwards-skilled-workers-urge-norway-to-keep-the-six-year-citizenship-route"
+          }
+        ]
+      },
+      {
+        "emoji": "💧",
+        "text": "Hydro reservoirs are draining to unusually low levels for the time of year, which matters for winter power supply and prices.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/3B6pOX/vannmagasinene-toemmes-uvanlig-lave-nivaaer"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🧾",
+        "text": "Next year's tax card (skattekort) is out. If you adjusted your home's value last year, check whether you need to do it again.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/R1yj9O/endret-du-boligverdien-i-fjor-sjekk-om-du-maa-gjoere-det-igjen"
+          }
+        ]
+      },
+      {
+        "emoji": "🏦",
+        "text": "Norges Bank makes its last rate decision of the year. Economists expect a hold but warn that rates will stay high for a long time and could rise again.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/i/vkOmbm"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🔥",
+        "text": "Second district-heating pipe burst in six weeks: steam and asphalt shot up in the city centre, a man in his 50s was seriously hurt and buildings were evacuated. The damage has been repaired, and Hafslund Celsio hoped to get heating back to everyone overnight.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/kM3MJ6/skadestedet-er-reparert-etter-fjernvarmelekkasjen-i-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🏡",
+        "text": "The city council was set to adopt a new small-house plan that lifts the building ban on about 28,000 properties, in place since 2022.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/AR3bqn/ny-smaahusplan-for-oslo-klar-i-dag-opphever-byggeforbudet-for-28000-eiendommer"
+          }
+        ]
+      },
+      {
+        "emoji": "🌙",
+        "text": "Ruter is testing an all-night T-bane through the end of the year.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/nyheter/teste-nattapen-t-bane"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🎣",
+        "text": "Skatteetaten warns that fake messages about the new tax card are already going around. Don't click links in texts or emails; log in through skatteetaten.no yourself.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/j3z04n/skattekortet-advarer-mot-svindelforsoek"
+          }
+        ]
+      },
+      {
+        "emoji": "🔓",
+        "text": "Data breaches: NorgesGruppen has paused gift card sales after a breach at several retailers that may have exposed email addresses and phone numbers, and the Research Council says 28,000 people were affected by a breach there. Watch for phishing.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/i/z0rl5K"
+          },
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/GPQryq/datainnbrudd-hos-forskningsraadet-28000-personer-beroert"
+          }
+        ]
+      },
+      {
+        "emoji": "🌧️",
+        "text": "Oslo weather: dry and cold today (1°/-3°), then mild and wet over the weekend (3–4°, rain or sleet Friday to Sunday). Most of the country is likely to miss a white Christmas.",
+        "sources": [
+          {
+            "label": "Yr",
+            "url": "https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-2256530/Norge/Oslo/Oslo/Meteorologisk%20institutt"
+          },
+          {
+            "label": "The Local",
+            "url": "https://www.thelocal.no/20261216/what-are-the-chances-of-a-white-christmas-in-norway-this-year"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎡",
+        "text": "Jul i Vinterland in Spikersuppa: free Christmas market with concerts, theatre, a Ferris wheel and street food (Sat 10–21, Sun 10–20).",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/jul-i-vinterland"
+          }
+        ]
+      },
+      {
+        "emoji": "🎭",
+        "text": "Free family theatre \"Den magiske julegrøten\" at Aker Brygge this weekend: Saturday at 12:00 and 14:00, Sunday at 14:00 and 16:00.",
+        "sources": [
+          {
+            "label": "Stayhappening",
+            "url": "https://stayhappening.com/e/jul-p%C3%A5-aker-brygge-andamp-gratis-teater-for-hele-familien-E2IT07CC7MD"
+          }
+        ]
+      }
+    ]
+  }
+}
