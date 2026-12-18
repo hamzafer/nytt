@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-18",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🏦",
+        "text": "Norges Bank held the policy rate unchanged at 4.5%, saying inflation has stayed above target for several years and may remain elevated longer than expected. Governor Ida Wolden Bache flagged that a further rate hike could be needed depending on how the economy develops.",
+        "sources": [
+          {
+            "label": "Norges Bank",
+            "url": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-17-rente/"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "PM Jonas Gahr Støre ruled out bringing Rødt or MDG into government before the 2029 election, saying policy differences on key areas are too wide for day-to-day cabinet cooperation.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/store-utelukker-rodt-og-mdg-i-regjering-fram-til-neste-valg-1.18097550"
+          }
+        ]
+      },
+      {
+        "emoji": "🍽️",
+        "text": "Chefs and servers from top Norwegian restaurants are turning to Caritas for free legal help over harassment, extreme hours, and unpaid overtime—with Caritas noting that many foreign staff aren't unionized and are especially vulnerable. Labour Minister Kjersti Stenseng says the industry needs a reckoning.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/7P5lrv/statsraad-kjersti-stenseng-om-fryktkultur-paa-norske-topprestauranter"
+          }
+        ]
+      },
+      {
+        "emoji": "👑",
+        "text": "Former Oslo police chief Hans Sverre Sjøvold told NRK that King Harald felt police were logging the royal family's movements too closely and wanted to protect his family's privacy.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/-kong-harald-mente-politiet-registrerte-kongefamiliens-bevegelser-for-mye-1.18097503"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🧾",
+        "text": "400,000 people have already updated their 2027 tax card (skattekort) in the first two days, out of 1.2 million who checked it. Skatteetaten urges residents to review income, loans, interest, and property value now—especially if your finances changed recently—to avoid an unexpected tax bill.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/400.000-nordmenn-har-allerede-endret-skattekortet-1.18097506"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "The Norwegian Armed Forces (Forsvaret) plans uniform national rules for vehicles entering military sites, without imposing a blanket ban on Chinese cars. The review follows September's Home Guard exercise in Oslo, where soldiers found Chinese-owned rental cars had recorded video of troops and gate access codes.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/9BEomW/forsvaret-varsler-nye-regler-for-biler-paa-militaere-omraader"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🔧",
+        "text": "Corrosion may be behind both major Oslo district-heating pipe bursts in Rosenkrantz' gate (Wednesday) and Grønland (Nov 4), Hafslund Celsio said Thursday evening. Both pipes were laid in the 1990s using older technology, and energy regulator NVE says it still hasn't received the report from the November rupture.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/wd8KX5/hafslund-korrosjon-kan-vaere-aarsak-til-brudd-i-fjernvarmeroer"
+          }
+        ]
+      },
+      {
+        "emoji": "🚇",
+        "text": "Minor morning Ruter disruptions: T-bane line 5 has an early departure skipping stops between Vestli and Rødtvet, and buses 83 and 80E now start and end at Hausmanns bru—check live status in the Ruter app before heading out.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/avvik/"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "❄️",
+        "text": "Yellow snow warning west and south of Oslo from 13:00 today to 13:00 Saturday: 15–25 cm of snow is forecast for parts of Buskerud, Vestfold, Telemark, and Agder, bringing tough driving conditions and possible mountain-pass closures. In Oslo itself, expect a mild, soggy weekend at 0–5°C with rain all three days (around 7 mm today, 15 mm Saturday, 6 mm Sunday).",
+        "sources": [
+          {
+            "label": "Yr",
+            "url": "https://www.yr.no/nb/farevarsler"
+          },
+          {
+            "label": "Yr Oslo",
+            "url": "https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-72837/Norge/Oslo/Oslo/Oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🥙",
+        "text": "Producer Fresh Food in Moss had to destroy over 5.5 tonnes of kebab meat—more than 30,000 servings—after two salmonella strains were found; Mattilsynet criticized the company for failing to notify authorities promptly.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/yz7OAK/maatte-destruere-over-5-5-tonn-kebabkjoett-etter-salmonellafunn"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🧺",
+        "text": "Bondens marked (Farmers' Market) at Vinkelplassen in Bogstadveien starts today at 11:00—free to browse local food, baked goods, and holiday treats in Majorstuen.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🛍️",
+        "text": "Vestkanttorvet Saturday market runs tomorrow from 09:00 (free entry), a classic weekend stop for vintage finds, antiques, and last-minute gifts.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "Weekend Christmas markets (free entry): Jul i Vinterland at Spikersuppa (opens 12:00 today, 10:00 Saturday) and Bærums Verk (from 10:00) run all weekend, and Nasjonalmuseet – Arkitektur has a free \"Bygg en juleby!\" workshop from 10:00 today if you want to stay out of the rain.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      }
+    ]
+  }
+}
