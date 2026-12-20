@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-20",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "⚡",
+        "text": "US investment giant Blackstone wants to build a 1,000-decare data center outside Gjøvik requiring up to 650 MW—over a third of Innlandet's entire power demand—but Statnett says the Østlandet grid won't have capacity until after 2040. Meanwhile, the government is drafting new licensing rules to give Norway tighter control over data center projects.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/onsker-a-bygge-giga-datasenter-far-ikke-strom-for-etter-2040-1536026"
+          }
+        ]
+      },
+      {
+        "emoji": "⚽",
+        "text": "Erling Braut Haaland scored twice as Manchester City beat Hull on Saturday, equalling Alan Shearer's 30-year-old Premier League record from 1996 for the fastest path to 150 goal involvements (goals and assists).",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/haaland-tangerte-legendarisk-shearer-rekord-1536560"
+          }
+        ]
+      },
+      {
+        "emoji": "🤾‍♀️",
+        "text": "Norway's women's handball team plays for Euro bronze today, marking Stine Ruscetta Skogrand's (33) 199th and final international match for Norway.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/sport/i/vkOVXp/i-dag-er-det-slutt-for-stine-skogrand-den-smilende-krigeren"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🚗",
+        "text": "Norwegian ports are packed with electric cars ahead of Jan 1, when the EV VAT exemption threshold is halved from 300,000 to 150,000 NOK alongside a 2.7% adjustment to vehicle fees. Drammen Port has already hit a record 165,000 cars this year with overflow routed to Borg Havn in Fredrikstad—worth knowing if you're trying to get a new EV registered before New Year's.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/naeringsliv/i/0v43OA/elbilrush-ekstremt"
+          }
+        ]
+      },
+      {
+        "emoji": "💡",
+        "text": "With Norway's grid operators planning 329 billion NOK in upgrades through 2034, Statnett is gradually phasing down industry discounts starting next year, while the Energy Minister says the government won't overhaul the grid-fee (nettleie) model despite warnings from industry and homeowners over rising bills.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/energi-og-klima/i/Wmq77j/nettleien-oeker-noen-maa-betale"
+          }
+        ]
+      },
+      {
+        "emoji": "🥩",
+        "text": "Grocery chains say this year's pre-Christmas \"ribbekrig\" is one of the toughest in years, pushing pork belly (ribbe) prices down to 59 NOK per kilo for anyone still doing holiday grocery shopping.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/privatoekonomi/i/aGPm2d/ribbekrigen-det-gikk-paa-stoltheten-loes"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "After November's massive signaling-system test went smoothly, Ruter and Sporveien have cancelled the planned February T-bane shutdown altogether. Easter's closure is also shifted to March 23–26 (Tue–Fri) so full metro service runs for Norway–England at Ullevaal on March 27, and the final four-day shutdown is set for Oct 7–10 during autumn break.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://www.mynewsdesk.com/no/ruter/pressreleases/faerre-t-banestenginger-og-justert-dato-foer-landskamp-i-paasken-3490675"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "The worker injured when a second central Oslo district-heating pipe ruptured on Wednesday suffered serious burns and is being treated at Haukeland University Hospital, according to his employer—raising questions about Hafslund's assurances that it is safe to be near pipes under inspection.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/R1y4KJ/fikk-alvorlige-brannskader-etter-fjernvarmelekkasjen-faar-behandling-paa-haukeland"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🧊",
+        "text": "Police across Sør- and Østlandet warned of very slippery roads and multiple off-road incidents on Saturday as temperatures hover near freezing during the Christmas rush—allow extra travel time if heading out of town, while Oslo itself faces steady rain and around 4°C for much of Sunday.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/politiet-svart-glatt-pa-veiene-1536550"
+          }
+        ]
+      },
+      {
+        "emoji": "💨",
+        "text": "MET Norway has yellow gale warnings along parts of the northern coast (Lofoten/Vesterålen and Finnmark) tapering off through Sunday morning and afternoon, plus orange ship-icing warnings in northern offshore areas.",
+        "sources": [
+          {
+            "label": "MET Norway",
+            "url": "https://www.met.no/vaer-og-klima/Ekstremvaervarsler-og-andre-farevarsler"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland at Spikersuppa is open today 10:00–20:00 on Karl Johans gate with free entry, holiday food stalls, gift stands, carnival rides, and the skating rink right next door.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/en/event/jul-i-vinterland-christmas-market-in-spikersuppa"
+          }
+        ]
+      },
+      {
+        "emoji": "🥐",
+        "text": "Today (12:00–17:00) is the final day of the cozy courtyard Christmas market at Aanerud Bakeri in Homansbyen (Hegdehaugsveien 28), with free entry, fire pits, fresh baked goods, crafts, and warm drinks in the greenhouse bar.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://metropol.vartoslo.no/events/julemarked-i-homansbyen-MjU1NzY1LDIwMjYtMTItMjAgMTE6MDA="
+          }
+        ]
+      }
+    ]
+  }
+}
