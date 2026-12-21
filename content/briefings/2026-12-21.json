@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-21",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "Shortly before the Crown Prince couple learned Marius Borg Høiby was about to be arrested in August 2024, the head of the Royal Court spoke with the Justice Ministry's top civil servant—a call they did not want disclosed to the press—sparking sharp criticism over confidentiality in the justice sector.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/JnExdm/etterlyser-svar-etter-hoeiby-varsling-svekker-tilliten-til-hele-justissektoren"
+          }
+        ]
+      },
+      {
+        "emoji": "🤾‍♀️",
+        "text": "Norway's women's handball team lost the Euro bronze match to Hungary on Sunday and has filed an official protest over a controversial late VAR decision that awarded Hungary a go-ahead goal after referees had first blown for a foul.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/norge-tapte-bronsefinalen-etter-ellevilt-drama-1536594"
+          }
+        ]
+      },
+      {
+        "emoji": "❄️",
+        "text": "Meteorologists say hopes for a white Christmas are essentially over for most of Norway this year, with no snow expected south of Nordland—though a dip in temperatures on Dec 23 could still bring light snow to Nordland and Tromsø.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/AR3Qqx/haapet-om-en-hvit-jul-er-ute-for-de-fleste"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "Nearly 73% of Norwegian households have signed up for Norgespris, and current subscribers must actively re-enroll for 2027; KrF now wants to flip the electricity-price scheme to automatic opt-out in the four southernmost price zones, a move estimated to cost an extra 2.3 billion NOK.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/krf-vil-snu-norgespris-pa-hodet-kan-koste-2-3-milliarder-ekstra-1536434"
+          }
+        ]
+      },
+      {
+        "emoji": "🧾",
+        "text": "Norway's Ministry of Finance published its overview of tax changes taking effect Jan 1, 2027: the personal allowance (personfradrag) rises from 114,540 to 121,155 NOK, the top minimum deduction (minstefradrag) on wages climbs to 99,500 NOK, and social security contributions (trygdeavgift) on wages drop 0.1 points to 7.5%, while top bracket-tax rates (trinn 4 and 5) edge up 0.1 points to 16.9% and 17.9%.",
+        "sources": [
+          {
+            "label": "Regjeringen",
+            "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "Ruter's holiday schedules kick in on Christmas Eve (Dec 24), with Saturday service from 04:00 to 16:00 and 30-minute intervals after 16:00, followed by Sunday schedules on Dec 25–26 (no B1 island ferry all three days) and 15-minute holiday service on T-bane lines 2–3 and trams from Dec 28–30 (Line 1 running only Frognerseteren–Helsfyr).",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/praktisk-informasjon/juleruter"
+          }
+        ]
+      },
+      {
+        "emoji": "🚰",
+        "text": "Oslo's Water and Sewerage Agency is shutting off water today (Monday) in parts of Høybråten (Starveien), Skøyen (Madserud allé), Fagerborg (Hertzbergs gate), and Ljan (Furumoen, Gladvollveien, Kjærlighetsstien)—residents there are advised to fill bottles and buckets ahead of time and not flush wet wipes.",
+        "sources": [
+          {
+            "label": "Avisa Oslo",
+            "url": "https://www.ao.no/mange-mister-vannet-ber-folk-forberede-seg/s/80-128-119280"
+          }
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "text": "Fourteen people have been indicted under Norway's organized-crime \"mafia paragraph\" following a two-year police investigation into an Oslo network accused of drug trafficking, financial crime, and violence.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/kriminelt-nettverk-avslort-i-oslo-14-personer-tiltalt-under-mafiaparagrafen-1536465"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🚛",
+        "text": "Major east–west route E134 (Haukelivegen) is closed at Austmannalia in Ullensvang after a truck overturned early Monday on slippery roads; no one was injured, and the Norwegian Public Roads Administration aims to reopen the road around 10:00.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/e134-stengt-etter-lastebilvelt-i-ullensvang-1.18097850"
+          }
+        ]
+      },
+      {
+        "emoji": "🏔️",
+        "text": "After three winters with unusually low snow, UiT avalanche researcher Audun Hetland warns Norway's luck won't hold and backs a push for a national avalanche center—a timely reminder to check NVE's Varsom forecasts if you're heading to the mountains over the holidays.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/advarer-for-ny-skredsesong-1535106"
+          }
+        ]
+      },
+      {
+        "emoji": "🔌",
+        "text": "In a practical home-use test by insurer Gjensidige, a power strip bought from Temu exceeded 90°C in about 20 minutes before technicians aborted the test over fire fears—worth keeping in mind if you're gifting or plugging in cheap uncertified electronics this Christmas.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/naeringsliv/i/xJ4laB/testet-temu-elektronikk-skremmende"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎶",
+        "text": "Haugerud kirke is hosting a free local Christmas concert tonight (Monday, 19:00–20:15) featuring Winta, Ove-Kenneth, and Carl-Christian with band—free entry for anyone looking for a cozy pre-Christmas evening out.",
+        "sources": [
+          {
+            "label": "Utgang",
+            "url": "https://utgang.no/arrangement/julekonsert-med-winta-ove-kenneth-og-carl-christian-med-band-2026-12-21"
+          }
+        ]
+      },
+      {
+        "emoji": "🧠",
+        "text": "If you'd rather stay central, Hobo Bar is running its free Monday quiz tonight at 18:00, and the free Christmas market at Bærums Verk is open daily from 10:00 through Dec 23.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/oslo-for-deg/billig-oslo/gratis-arrangement"
+          }
+        ]
+      }
+    ]
+  }
+}
