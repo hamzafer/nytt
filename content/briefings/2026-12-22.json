@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-22",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "Commentators are criticizing revelations that Marius Borg Høiby, the then-Crown Prince couple, and the Royal Court all knew in advance that police planned to arrest Høiby in August 2024. King Haakon confirmed he called PST to offer assistance and transport, and critics warn the advance notice risked evidence tampering—noting police received a smashed phone without a SIM card.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/reagerer-pa-at-kongehuset-visste-at-hoiby-skulle-pagripes-1536721"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "Prime Minister Jonas Gahr Støre reshuffled his cabinet on Monday, appointing Labour MP Rune Støstad from Oppland as the new Minister of Agriculture and Food, replacing Nils Kristen Sandtrøen. Støstad has chaired Parliament's Standing Committee on Business and Industry and represented Oppland since 2021.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/vkOb85/statsministeren-varsler-endringer-i-regjeringen"
+          }
+        ]
+      },
+      {
+        "emoji": "🤖",
+        "text": "Nordre Follo municipality apologized after testing an unapproved AI tool (Gillie.AI) on around 100 elderly care patients without legal clearance as medical equipment. The Norwegian Medical Products Agency (DMP) is warning that municipalities and providers are increasingly adopting unapproved AI health tools.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/JnJjnj/brukte-ulovlig-ki-paa-pasienter-legger-oss-flate"
+          }
+        ]
+      },
+      {
+        "emoji": "🌐",
+        "text": "Israel's top diplomat in Norway, chargé d'affaires Eytan Halon, told NRK it is Norway's responsibility to repair bilateral relations and urged Oslo to stop talking about sanctions and move on.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/israels-overste-diplomat-i-norge-norges-ansvar-a-bedre-forholdet-1536333"
+          }
+        ]
+      },
+      {
+        "emoji": "🌋",
+        "text": "Researchers at UiT The Arctic University of Norway discovered a rare underwater mud volcano 400 meters deep, and the find will be presented by Sir David Attenborough in episode five of BBC's upcoming nature series Blue Planet III.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/norsk-oppdagelse-med-i-ny-bbc-serie-1536700"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🏦",
+        "text": "Norway's Supreme Court ruled that Nordea breached its duty of care when an 87-year-old customer was manipulated into transferring 2.2 million NOK to scammers, ordering the bank to cover 25% of his loss. Lawyers say the ruling could strengthen the position of other social-engineering fraud victims seeking compensation from their banks.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/GPQKwJ/dom-i-hoeyesterett-bedragerioffer-faar-erstatning-fra-banken"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "DNB Eiendom expects Norwegian home prices to rise 2.5% overall in 2027, but predicts Oslo prices will stay flat as the market hits its floor—while Tromsø (+7%) and Bergen (+5%) lead national growth.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/yz7bgJ/blir-ingen-prisfest"
+          }
+        ]
+      },
+      {
+        "emoji": "🎰",
+        "text": "Norway's Gaming Authority (Lotteritilsynet) has opened an investigation into the illegal online casino CasinoFriday and its backers following an NRK investigation, stepping up enforcement against unlicensed gambling operators targeting Norwegians.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/vil-undersoke-selskap-og-bakmenn-etter-nrk-sak-1536423"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚌",
+        "text": "Ruter's Christmas schedules kick in on Dec 24, running Saturday schedules from 04:00 to 16:00 before dropping to half-hourly service on trams, T-bane, and most buses (and hourly on some bus lines), followed by Sunday schedules on Dec 25–26. The B1 island ferry is cancelled all day Dec 24–26, so check the Ruter app before heading out.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/praktisk-informasjon/juleruter"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "Seven people in two cars were involved in a southbound traffic accident on the E18 at Lysaker on Monday evening, leaving one child seriously—though not life-threateningly—injured.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/barn-alvorlig-skadet-etter-trafikkulykke-pa-e18-1536719"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🌊",
+        "text": "MET Norway has yellow gale warnings active along parts of the western coast (Åna-Sira to Stad) and northern coast (Loppa to Vardø) today with winds up to 15–20 m/s, plus orange severe vessel-icing alerts in northern sea areas—worth keeping in mind for holiday ferry or coastal boat travel.",
+        "sources": [
+          {
+            "label": "Yr",
+            "url": "https://www.yr.no/nb/farevarsler"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland at Spikersuppa is open daily with free entry through January 3, featuring Christmas market stalls, an ice-skating rink, and holiday activities right in central Oslo.",
+        "sources": [
+          {
+            "label": "Jul i Vinterland",
+            "url": "https://www.julivinterland.no/"
+          }
+        ]
+      },
+      {
+        "emoji": "🎬",
+        "text": "Deichman Bjørvika's basement cinema is hosting a free holiday film screening today from 12:00 to 13:30 (ages up to 6, no ticket needed, first come, first served).",
+        "sources": [
+          {
+            "label": "Deichman",
+            "url": "https://deichman.no/event/feriekino-_dnr5Vc6VkY"
+          }
+        ]
+      }
+    ]
+  }
+}
