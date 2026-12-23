@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-23",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "King Haakon opened up to NRK about fearing he would lose Queen Mette-Marit when her illness became life-threatening in June and required a lung transplant, adding that she has still been in and out of hospital since the operation.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009"
+          }
+        ]
+      },
+      {
+        "emoji": "🐟",
+        "text": "Norway is raising northern cod and haddock quotas for 2027—the first cod quota increase in six years—though a 22% cut in the saithe (sei) quota is sparking concern about that stock.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/aukar-torskekvotene-for-forste-gong-pa-seks-ar-1536773"
+          }
+        ]
+      },
+      {
+        "emoji": "🛒",
+        "text": "A new Competition Authority (Konkurransetilsynet) report shows Norwegian grocery chains sold 8.1 billion NOK worth of goods at a loss in 2025, led by their own-brand meat products and diapers. Suppliers warn those losses can push up prices on branded items, which retail association Virke disputes.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/naeringsliv/i/KLpq4e/solgte-varer-for-8-milliarder-med-tap"
+          }
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "text": "Both Høyre and SV want to tighten rules after municipal CEOs moved straight into new top jobs while still drawing full severance pay, though Local Government Minister Bjørnar Skjæran wants municipalities to keep deciding for themselves.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/reagerer-pa-dobbeltlonn-statsraden-vil-la-kommunene-bestemme-selv-1536800"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🎆",
+        "text": "Volunteers have launched citizens' initiatives against private fireworks on Minsak.no in more than 117 Norwegian municipalities, with several already collecting enough signatures in just a few days to bring the issue before their local councils.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/pMpOoG/innbyggerforslag-mot-privat-fyrverkeri-opprettet-i-over-117-kommuner"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "Real estate association Eiendom Norge forecasts only a modest 2% rise in Norwegian home prices in 2027, expecting a relatively quiet housing market next year.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/naeringsliv/i/EbwXXA/eiendom-norge-tror-boligprisene-vil-stige-med-2-prosent-i-2027"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚶",
+        "text": "Oslo's city government wants to sharply cut car traffic on Grünerløkka's Markveien and the surrounding area, aiming long-term for a continuous pedestrian street from Grünerløkka to Kvadraturen—potentially Norway's longest.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/JnEO8J/byraadet-i-oslo-vil-fjerne-bilene-fra-grunerloekka-vil-lage-norges-lengste-gaagate"
+          }
+        ]
+      },
+      {
+        "emoji": "🌧️",
+        "text": "Oslo is heading into Christmas Eve with rain and umbrellas instead of snow, though NRK reports visiting tourists are still upbeat about the capital's holiday vibe—just plan for wet streets if you're out today.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/fornoyde-turister-i-regntunge-oslo-1536698"
+          }
+        ]
+      },
+      {
+        "emoji": "🏡",
+        "text": "The King is renting out a 103-square-meter detached house on the royal Skaugum estate in Asker just outside Oslo for 23,500 NOK a month—potentially putting the tenant right next door to the royal couple.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/naeringsliv/i/8PBL2E/kongen-leier-ut-paa-skaugum"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🧸",
+        "text": "The strike at 52 private FUS kindergartens nationwide is now in its third week, with NHO inviting unions to a new negotiation meeting as affected parents hope for a deal before New Year's.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/foreldre-haper-pa-losning-na-inviterer-nho-til-nytt-mote-1536783"
+          }
+        ]
+      },
+      {
+        "emoji": "🌊",
+        "text": "MET Norway has yellow gale warnings active today along parts of the western coast (Obrestad–Ona, up to 15–20 m/s) and northern coast (Rørvik–Grense Jakobselv, up to 15 m/s), easing by evening—worth checking if you have holiday ferry or coastal travel.",
+        "sources": [
+          {
+            "label": "Yr",
+            "url": "https://www.yr.no/nb/farevarsler"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "More than 900 volunteers are gearing up for Alternativ Jul at Sentralen in central Oslo, hosting three full days of free Christmas meals and celebrations for anyone who needs a place to be over the holidays.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/alternativ-jul-galskap-sett-i-system-1536616"
+          }
+        ]
+      },
+      {
+        "emoji": "⛸️",
+        "text": "Jul i Vinterland at Spikersuppa is open daily with free entry through January 3, with Christmas market stalls and outdoor ice skating right in central Oslo.",
+        "sources": [
+          {
+            "label": "Jul i Vinterland",
+            "url": "https://www.julivinterland.no/"
+          }
+        ]
+      }
+    ]
+  }
+}
