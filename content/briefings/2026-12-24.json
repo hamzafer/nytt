@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-24",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🔓",
+        "text": "About one million Coop customers and a large number of Megaflis customers have had personal data exposed after hackers breached their shared subcontractor Yotpo. Names, email addresses, order numbers, and purchase details leaked for Coop customers, and both chains warn shoppers to watch out for phishing emails and SMSes referencing past orders.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/coop-og-megaflis-ramma-av-datainnbrot-1536879"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "A Norwegian flight bound for Alta via Tromsø with over 180 passengers had to abort takeoff and brake hard at Oslo Airport Gardermoen yesterday evening after a loud \"boom\" and engine failure. Emergency crews rushed to the runway, nobody was injured, and airport readiness quickly returned to normal.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/fly-matte-brabremse-under-takeoff-horte-et-stort-boom-1536874"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "Former Justice Minister Emilie Enger Mehl landed back at Gardermoen last night after finishing her studies in Asia, telling reporters she needs more time to think before deciding whether to run to replace Trygve Slagsvold Vedum as Senterpartiet leader.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/mehl-om-ledervervet-jeg-har-lyst-til-a-tenke-mer-det-er-et-stort-sporsmal-1536830"
+          }
+        ]
+      },
+      {
+        "emoji": "👑",
+        "text": "Princess Märtha Louise will skip today's Christmas Eve church service in Asker to stay with Durek Verrett, who remains hospitalized at Rikshospitalet after a long stay, while Queen Mette-Marit is also sitting out the service.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/yz7rJe/prinsesse-martha-louise-deltar-ikke-i-julegudstjenesten-i-asker-durek-verrett-fortsatt-paa-sykehus"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💸",
+        "text": "New 2027 income tax rules take effect on Jan 1: the personal allowance (personfradrag) rises from 114,540 NOK to 121,155 NOK and the cap on the standard wage deduction (minstefradrag) climbs from 95,700 NOK to 99,500 NOK, while bracket tax (trinnskatt) on the top two brackets rises by 0.1 percentage points to 16.9% and 17.9%. Worth double-checking your 2027 tax card (skattekort) before your first January paycheck.",
+        "sources": [
+          {
+            "label": "Regjeringen.no",
+            "url": "https://www.regjeringen.no/id3197601/"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "Ruter's holiday schedules kick in today: Oslo transit runs on Saturday schedules until 16:00, then T-bane, trams, and most buses drop to every 30 minutes (and hourly on some bus lines), while the B1 island ferry is cancelled today, Dec 25, Dec 26, and Jan 1. Dec 25–26 run on Sunday schedules before romjul holiday timetables take over Dec 28–30.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/buss-jul-julaften/t-bane-buss-og-trikk-noen-linjer-gar-en-gang-i-timen/1378465"
+          }
+        ]
+      },
+      {
+        "emoji": "🚔",
+        "text": "Oslo police have charged a minor boy and two men after alleging the boy offered 100,000 NOK in encrypted channels on Dec 12 to have a man killed in Oslo, with details later moved to Signal; the boy denies guilt through his defense lawyer.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/lMz0do/mindreaarig-gutt-siktet-for-drapsbestilling-i-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🚨",
+        "text": "Emergency services, rescue crews, volunteers, and fire mascot Bjørnis rolled up to Rikshospitalet with flashing lights on lille julaften for the tenth year in a row to bring holiday cheer to hospitalized children.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🛡️",
+        "text": "Telecom regulator Nkom urged mobile, internet, and data-center providers to raise their alert level over the holidays after recording a sharp rise in cyberattacks against Norwegian businesses over the past week, when many teams have reduced staffing.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/teknologi/i/z0rygO/nkom-skjerper-beredskapen-foer-jul"
+          }
+        ]
+      },
+      {
+        "emoji": "🍷",
+        "text": "Vinmonopolet is closed for four straight days from today (Christmas Eve) through Sunday, Dec 27, reopening on Monday, Dec 28—and remember grocery stores also close early today on julaften.",
+        "sources": [
+          {
+            "label": "Nettsak",
+            "url": "https://nettsak.no/mat-drikke/polet-apningstider-jul-2026-stengt-julaften-romjul-nyttarsaften"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎡",
+        "text": "Jul i Vinterland in Spikersuppa is open 11:00–20:00 from Dec 25 and through romjul, offering free admission, holiday activities, concerts, street food, and ice skating right in the middle of Karl Johans gate.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/event/jul-i-vinterland"
+          }
+        ]
+      },
+      {
+        "emoji": "🪩",
+        "text": "Looking ahead to post-Christmas nightlife, Jaeger's annual Romjulsfestivalen runs between Christmas and New Year's Eve with a packed lineup of DJs and live sets including Funk For Forest, Anfisa Letyago, and Skatebård.",
+        "sources": [
+          {
+            "label": "Jaeger",
+            "url": "https://jaegeroslo.no/romjulsfestivalen-for-2026-confirmed/"
+          }
+        ]
+      }
+    ]
+  }
+}
