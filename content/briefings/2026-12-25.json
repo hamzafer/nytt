@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-25",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "King Haakon attended his first Christmas Eve church service as monarch at Asker Church yesterday alongside Queen Sonja, Crown Princess Ingrid Alexandra, and other family members, marking the royal family's first Christmas since King Harald's passing in August. Queen Mette-Marit and Princess Märtha Louise did not attend.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/her-helsar-haakon-pa-presten-etter-si-forste-julegudsteneste-som-konge-1536922"
+          }
+        ]
+      },
+      {
+        "emoji": "📈",
+        "text": "Central Bank Governor Ida Wolden Bache warned in an interview that Norges Bank may need to raise the interest rate before next summer as underlying inflation hovers near 3%. The bank's updated forecast now expects inflation won't return to its 2% target until 2029.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/boers-og-finans/i/AR3BWj/sentralbanksjefen-varsler-mulig-renteheving-inflasjonsmaalet-naas-foerst-i-2029"
+          }
+        ]
+      },
+      {
+        "emoji": "💸",
+        "text": "Vipps suffered delays and error messages on Christmas Eve evening as Norwegians rushed to send holiday money gifts, though tap-to-pay stayed up. The issue was fixed overnight, and Vipps confirmed that all delayed transfers went through.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924"
+          }
+        ]
+      },
+      {
+        "emoji": "🔍",
+        "text": "NRK reports that a major drug theft and alleged plans to kill a gang leader outside Bastøy prison are central parts of the police investigation into the murder of Metkel Betew. Police suspect two men of ordering the killing.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/opplysninger-til-nrk-stort-narkotyveri-del-av-etterforskningen-etter-drapet-pa-betew-1536873"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "⚡",
+        "text": "Ordering for the 2027 Norgespris fixed electricity and district-heating scheme opens Tuesday, Jan 5, with the government extending the deadline to Jan 20 for it to cover January usage—and you must actively re-order even if you already have Norgespris in 2026. The 2027 rate is proposed to rise from 40 to 45 øre/kWh (excluding VAT), while households that don't opt in stay on standard electricity support (strømstønad).",
+        "sources": [
+          {
+            "label": "Regjeringen.no",
+            "url": "https://www.regjeringen.no/no/aktuelt/norgespris-for-2027-kan-bestilles-fra-5.-januar/id3186516/"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "ESA has approved Norway's extension of the EV VAT exemption through 2027, with the 2027 budget proposing to halve the VAT-free threshold for buying or leasing electric passenger cars from 300,000 NOK to 150,000 NOK. Anyone planning to buy an EV above 150,000 NOK should keep the lower threshold in mind heading into the new year.",
+        "sources": [
+          {
+            "label": "Regjeringen.no",
+            "url": "https://www.regjeringen.no/no/aktuelt/esa-har-godkjent-merverdiavgiftsfritaket-for-elbiler-ut-2027/id3192554"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚨",
+        "text": "Police responded to a stabbing at Oslo S on Christmas Eve evening, where a man suffered minor injuries and was taken to hospital. Police are searching for one or more suspects.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/knivstikking-pa-oslo-s-1.18098300"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "Emergency crews rushed to a multi-family home fire on Nesodden in Akershus overnight on Christmas Day. Eight residents were evacuated and four were checked by paramedics on site for smoke inhalation.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🌬️",
+        "text": "MET has yellow gale and storm warnings active today along much of the western and northern coast—including Måløy–Stad, Stad–Svinøy, Ona–Rørvik, Lofoten/Vesterålen, and parts of Finnmark—plus a yellow ice warning for parts of inner Helgeland due to freezing rain. Check Yr before any coastal or northern holiday driving.",
+        "sources": [
+          {
+            "label": "Yr / MET",
+            "url": "https://www.yr.no/nb/farevarsler"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "Police received multiple emergency calls overnight after a driver headed south in the northbound lane of the E18 near Sande in Holmestrand, prompting Vegtrafikksentralen to lower speed limits along the stretch. Stay alert on holiday highways, and remember most grocery stores and Vinmonopolet are closed today and tomorrow (Dec 25–26).",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🗿",
+        "text": "Looking for Christmas weekend plans in Oslo? Vigeland Sculpture Park and Ekeberg Sculpture Park are open 24/7 for free, while MUNCH (10:00–18:00), Holmenkollen Ski Museum & Tower (10:00–16:00), and Fram/Kon-Tiki (10:00–17:00) are open all weekend, with the National Museum and Astrup Fearnley reopening Sunday, Dec 27.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/whats-on/christmas/opening-hours"
+          }
+        ]
+      },
+      {
+        "emoji": "🎷",
+        "text": "Free weekend culture: Fotografiens Hus is hosting the free photo exhibition *What we owe each other* daily from 12:00 through Sunday, and Blå's classic free Sunday concert with the Frank Znort Quartet kicks off at 16:00 on Dec 27.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/your-oslo/on-a-budget/free-events"
+          }
+        ]
+      }
+    ]
+  }
+}
