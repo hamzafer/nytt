@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-26",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🔐",
+        "text": "All four regional health authorities announced on Christmas Day that a subcontractor sending SMS messages to e-treatment patients suffered a cyberattack, potentially leaking phone numbers and message contents. Sykehuset Vestfold also confirmed patients have been targeted by SMS phishing scams asking for payment details, so avoid clicking payment links in health-related texts.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946"
+          }
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "text": "Sør-Øst Police confirmed a teenage boy—reported by NRK to be 15 years old—was arrested and remanded in custody on Monday, charged with attempting a terrorist act. Norway's domestic security service PST is assisting the investigation, though neither agency has disclosed the suspected ideology.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "Finland's Defence Ministry suspects a Russian military aircraft violated Finnish airspace near Porvoo in the Gulf of Finland on Friday evening, prompting an immediate investigation. The incident comes just two days after a Russian missile was shot down over Finland.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "One person was confirmed dead after a residential house fire in Hustadvika in Møre og Romsdal early Saturday morning.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/ein-person-omkom-i-bustadbrann-1536926"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💰",
+        "text": "Several income tax changes take effect Jan 1, 2027: the personal allowance (personfradrag) rises from 114,540 to 121,155 NOK, the maximum wage deduction (minstefradrag) climbs to 99,500 NOK, and national insurance (trygdeavgift) on wages drops 0.1 percentage points to 7.5%, while top bracket tax rates (steps 4 and 5, starting at 1,019,300 NOK) edge up 0.1 percentage points. The union dues deduction also rises to 8,950 NOK, so double-check your 2027 tax card (skattekort) if your income has changed.",
+        "sources": [
+          {
+            "label": "Regjeringen.no",
+            "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/"
+          }
+        ]
+      },
+      {
+        "emoji": "📈",
+        "text": "Starting Jan 1, 2027, Norway's tax-deferred share savings account (Aksjesparekonto) expands to include shares and equity certificates listed on multilateral trading facilities such as Euronext Growth.",
+        "sources": [
+          {
+            "label": "Regjeringen.no",
+            "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚋",
+        "text": "White smoke pouring from a manhole in Grefsenveien Friday evening turned out to be burned-out cables in the tram's power infrastructure, shutting the road and tram between Disen and Kjelsås for several hours. Normal traffic reopened just before midnight, though Ruter warned tram delays could linger.",
+        "sources": [
+          {
+            "label": "ABC Nyheter",
+            "url": "https://www.abcnyheter.no/nyheter/royk-fra-kumlokk-skyldtes-trolig-svikt-i-trikkens-stromforsyning-grefsenveien-fortsatt-stengt/1773573"
+          }
+        ]
+      },
+      {
+        "emoji": "🚇",
+        "text": "Ruter runs Sunday schedules all day today (Dec 26) and Sunday (Dec 27), with the B1 island ferry cancelled today. From Monday to Wednesday (Dec 28–30), romjul holiday timetables apply: T-bane line 1 only runs between Frognerseteren and Helsfyr, while T-bane lines 2 and 3 and daytime trams run every 15 minutes.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/buss-jul-julaften/t-bane-buss-og-trikk-noen-linjer-gar-en-gang-i-timen/1378465"
+          }
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "text": "Fire crews extinguished a blaze in two parked cars right next to Oslo Øst police station at Kjelsrud on Friday evening. There was no risk of spread to the station itself, and police are investigating the cause.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/brann-i-to-biler-ved-politistasjon-1536951"
+          }
+        ]
+      },
+      {
+        "emoji": "🚑",
+        "text": "A man in his 20s was seriously injured and rushed by ambulance to Ullevål Hospital in Oslo early Saturday morning after being stabbed multiple times at a gas station in Nannestad, Akershus.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/mann-knivstukket-i-nannestad-1536956"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🌬️",
+        "text": "MET has active yellow gale and storm warnings today along wide stretches of the Norwegian coast—from Svenskegrensa–Oksøy in the south up through Rogaland, Møre og Romsdal, Trøndelag, and Nordland—with offshore storm warnings extending into Sunday morning. Check Yr before any coastal or ferry travel.",
+        "sources": [
+          {
+            "label": "Yr / MET",
+            "url": "https://www.yr.no/nb/farevarsler"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎡",
+        "text": "Jul i Vinterland at Spikersuppa is open both today and Sunday from 11:00 with free entry, holiday market stalls, and winter lights in central Oslo.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/hva-skjer/jul/julearrangementer"
+          }
+        ]
+      },
+      {
+        "emoji": "🏡",
+        "text": "Norsk Folkemuseum on Bygdøy hosts Romjul activities both Saturday and Sunday from 11:00 (with guided holiday tours at 13:00), and on Sunday at 16:00 Kampen kirke hosts the contemplative Christmas concert *Tiden bak tiden*.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/hva-skjer/jul/julearrangementer"
+          }
+        ]
+      }
+    ]
+  }
+}
