@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-27",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🇪🇺",
+        "text": "Norway is set to be one of four countries (with Azerbaijan, Austria and Armenia) to chair the OSCE over the next four years, after an emergency meeting on Saturday. It becomes final if no member state files a written veto by Dec 31 at 17:00 Norwegian time.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/7P5vn8/norge-blir-trolig-formannskapsland-i-osse"
+          }
+        ]
+      },
+      {
+        "emoji": "🕵️",
+        "text": "Norway's new intelligence chief Lars S. Lervik told NRK the country should prepare for \"a more dangerous Russia\" in 2027, describing it as a gradual worsening. The official threat assessments come out Feb 9, 2027.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "At least 15 former political leaders from the Støre government took new jobs, roles or started companies without notifying the Quarantine Board as the law requires, according to a Filter Nyheter review. The board is now looking into 13 of them.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/dJm1gB/minst-15-ekspolitikere-broet-meldeplikten-tok-nye-jobber-uten-aa-si-fra"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💼",
+        "text": "A court case on whether part-time workers should get overtime pay for extra shifts (today they only get it above full-time hours) is \"the\" labour-market story right now. It could mean big back pay for many employees, and LO calls it the biggest change since the eight-hour day in 1919. Worth following if you work part-time.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/privatoekonomi/i/z0GJ2q/en-dramatisk-endring-for-norsk-arbeidsliv"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚗",
+        "text": "A pedestrian was hit by a car on Karl Johans gate at about 03:47 this morning and taken to the emergency clinic (legevakt). The driver fled, and police are asking anyone with information to call 02800.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/M51GEr/paakjoersel-i-oslo-sjaafoer-stakk-av"
+          }
+        ]
+      },
+      {
+        "emoji": "🚇",
+        "text": "Ruter runs a Sunday timetable today. From Monday to Wednesday (Dec 28–30), romjul timetables apply: T-bane line 1 runs only between Frognerseteren and Helsfyr, and lines 2 and 3 plus daytime trams run every 15 minutes.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/buss-jul-julaften/t-bane-buss-og-trikk-noen-linjer-gar-en-gang-i-timen/1378465"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🌤️",
+        "text": "After several grey days, Eastern Norway should finally get some sun today, with better weather until Tuesday. After that it turns colder across the country, and snow is possible on Østlandet on New Year's Eve. There are no active MET warnings for Oslo right now.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/r8WRKA/kaldere-vaer-i-vente-kan-bli-snoe-paa-nyttaarsaften"
+          }
+        ]
+      },
+      {
+        "emoji": "🛣️",
+        "text": "Driving conditions are tough in Buskerud and Telemark, with several accidents around Gol and Hemsedal and a snowplough in the ditch. Take care if you're heading to the mountains.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/Wmq52Q/krevende-kjoereforhold-i-buskerud-og-telemark-broeytebil-i-groeften"
+          }
+        ]
+      },
+      {
+        "emoji": "🎆",
+        "text": "New Year's Eve fireworks rules in Oslo: private fireworks are allowed only between 18:00 and 02:00, and only outside Ring 2. They're banned completely inside Ring 2 and in the wooden-house areas of Kampen and Vålerenga. Under-18s may not set them off, and rockets with sticks are banned everywhere.",
+        "sources": [
+          {
+            "label": "Oslo kommune",
+            "url": "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/fyrverkeri-i-oslo/"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland at Spikersuppa is open again today and Monday from 11:00, with free entry. Norsk Folkemuseum also has romjul activities both days from 11:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/hva-skjer/jul/julearrangementer"
+          }
+        ]
+      },
+      {
+        "emoji": "🦖",
+        "text": "For a cosy Sunday: there's a Christmas mystery trail at Naturhistorisk museum from 10:00, a family workshop at Nasjonalmuseet at 12:00 and a Christmas special tour there at 14:00. In the evening, Dirty Deeds play a Christmas show at Rockefeller at 19:00.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/hva-skjer/jul/julearrangementer"
+          }
+        ]
+      },
+      {
+        "emoji": "🪩",
+        "text": "Jaeger's Romjulsfestivalen continues: tonight it's Basement (Skatebård and others) vs Fanterier, and Monday has Funk For Forest live, with tickets on Tickster.",
+        "sources": [
+          {
+            "label": "Jaeger",
+            "url": "https://jaegeroslo.no/romjulsfestivalen-for-2026-confirmed"
+          }
+        ]
+      },
+      {
+        "emoji": "♟️",
+        "text": "Magnus Carlsen is among the leaders after day one of the World Rapid Chess Championship, so it's a good one to follow over the holidays.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/sport/i/1v79gl/magnus-carlsen-i-tetsjiktet-i-hurtigsjakk-vm"
+          }
+        ]
+      }
+    ]
+  }
+}
