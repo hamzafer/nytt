@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-28",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "✈️",
+        "text": "The Armed Forces confirmed that Russian aircraft entered Norwegian airspace twice this year, once west of Andøya in July and once east of Vardø in December, most likely because of pilot navigation errors. Norwegian fighter jets have scrambled 91 times so far in 2026, up from 41 in all of 2025, and the defence minister calls the violations unacceptable.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/mM12Bp/forsvaret-bekrefter-to-russiske-krenkelser-kampflyutrykninger-mer-enn-doblet"
+          }
+        ]
+      },
+      {
+        "emoji": "🏠",
+        "text": "The government has proposed a law that would let municipalities under heavy housing pressure ban or limit short-term rentals like Airbnb. Some local politicians say it goes too far against property rights.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/naeringsliv/i/dJmPkB/aapner-for-airbnb-forbud-svaert-skeptisk"
+          }
+        ]
+      },
+      {
+        "emoji": "🌬️",
+        "text": "A new survey shows support for wind power in Norway keeps falling, including among people who have lived near turbines for years.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020"
+          }
+        ]
+      },
+      {
+        "emoji": "👮",
+        "text": "The justice minister warns that more police jobs could stay empty next year, after one district offered free housing and still recruited only one new officer.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💰",
+        "text": "You have only a few days left to cut this year's tax. Saving in BSU (up to 27,500 kr a year, if you're eligible) gives a 10% tax deduction, and IPS gives up to 5,500 kr off your tax if you save the full 25,000 kr. Banks need the money in before New Year's, so don't leave it to Dec 31.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/53nKkE/siste-frist-for-redusert-skatt"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚆",
+        "text": "Oslo S will be completely closed to train traffic from July 17 to August 4 next summer for maintenance, so keep that in mind if you're planning summer trips by train. Neighbours affected by the noisiest work will be offered hotel stays.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/mM1lMl/oslo-s-stenger-i-to-uker-til-sommeren-naboer-faar-hotelltilbud"
+          }
+        ]
+      },
+      {
+        "emoji": "🗑️",
+        "text": "Bins are full after Christmas because Oslo's waste agency is collecting less often during the holidays (weeks 52 and 53). Flatten and tear up your cardboard to make room, and check your address's holiday pickup schedule on the city's website.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/Vx1v23/fulle-soeppelkasser-etter-jul-oslo-henter-avfallet-sjeldnere"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🧊",
+        "text": "After roads in Oslo were described as \"soap-slippery\" on Sunday evening, the Meteorological Institute is warning of icy roads and pavements across Eastern Norway again from Monday evening and into Tuesday. Wear shoes with good grip and leave extra time.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld"
+          }
+        ]
+      },
+      {
+        "emoji": "🔐",
+        "text": "DNB Finans had a data breach that may have exposed personal details of just under 10,000 customers with vehicle loans or leasing. DNB says bank accounts, BankID and passwords aren't affected, and the affected customers were emailed on Sunday. Watch out for phishing if you're one of them.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "☀️",
+        "text": "The sun is expected to shine in Oslo today for the first time in two weeks, so it's a good day for a walk before the ice comes back tonight.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/bkzxol/i-dag-skal-sola-skinne-i-hovedstaden-for-foerste-gang-paa-to-uker"
+          }
+        ]
+      },
+      {
+        "emoji": "🪩",
+        "text": "Romjulsfestivalen continues at Jaeger: Funk For Forest (live) tonight, Anfisa Letyago on Tuesday, and Bigup x Skankin Oslo drum and bass on Wednesday. Tickets are on Tickster.",
+        "sources": [
+          {
+            "label": "Jaeger",
+            "url": "https://jaegeroslo.no/romjulsfestivalen-for-2026-confirmed/"
+          }
+        ]
+      },
+      {
+        "emoji": "🎆",
+        "text": "For New Year's Eve, Ekeberg and St. Hanshaugen are free spots to watch the city's private fireworks. If you're at Ekeberg, the last tram back leaves around 01:50.",
+        "sources": [
+          {
+            "label": "Oslo Explore",
+            "url": "https://osloexplore.com/blog/new-years-eve-in-oslo"
+          }
+        ]
+      }
+    ]
+  }
+}
