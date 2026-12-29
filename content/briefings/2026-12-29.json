@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-29",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🇨🇺",
+        "text": "The US struck harbour facilities in Havana early Monday, and Foreign Minister Espen Barth Eide says the attack isn't in line with international law. He's urging the US and Cuba to settle things through dialogue.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/barth-eide_-_-ikke-i-trad-med-folkeretten-1537068"
+          }
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "text": "The Foreign Ministry (UD) has reinstated its advice against all travel to Cuba after the attack.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/GPQ75J/ud-gjeninnfoerer-reiseadvarsel-for-hele-cuba"
+          }
+        ]
+      },
+      {
+        "emoji": "🚨",
+        "text": "A 15-year-old boy has been remanded in custody and charged with attempted terrorism after police got tips about worrying social media posts. Police are now checking for links to extreme online communities.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/vkOBy5/15-aaring-paagrepet-og-siktet-for-forsoek-paa-terror-kom-med-bekymringsfulle-uttalelser-i-sosiale-medier"
+          },
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/politiet-etterforsker-om-terrorsiktet-gutt-kan-knyttes-til-ekstreme-nettsamfunn-1537063"
+          }
+        ]
+      },
+      {
+        "emoji": "🇫🇮",
+        "text": "Putin told Finland's president Stubb that the Russian missile that crossed into Finnish airspace did so by mistake. A researcher at the Norwegian Defence University College thinks it was probably deliberate.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/forsker-usannsynlig-at-russisk-missil-krysset-finsk-luftrom-ved-et-uhell-1537018"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💰",
+        "text": "The personal allowance (personfradrag) rises from 114,540 to 121,155 kr in 2027, which works out to about 1,455 kr a year in actual tax savings. These are the last days to make 2026 BSU deposits (under 34, up to 27,500 kr for a 10% tax deduction) or IPS deposits.",
+        "sources": [
+          {
+            "label": "Nettavisen",
+            "url": "https://www.nettavisen.no/okonomi/siste-sjanse-til-a-kutte-skatten-for-2026-dette-endres-fra-nyttar/s/80-95-373222"
+          }
+        ]
+      },
+      {
+        "emoji": "👮",
+        "text": "From 1 January, the general arming of police becomes law, and the prison service (kriminalomsorgen) takes over running the Trandum immigration detention centre.",
+        "sources": [
+          {
+            "label": "Regjeringen",
+            "url": "https://www.regjeringen.no/id3197321/"
+          }
+        ]
+      },
+      {
+        "emoji": "🏋️",
+        "text": "Gyms are pushing New Year deals, and consumer authorities have received hundreds of complaints, so read the binding period and cancellation terms before you sign.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/nordland/skal-du-begynne-a-trene-i-ar_-slik-far-du-den-beste-avtalen-for-deg-1.18087531"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🛡️",
+        "text": "The city government has presented a new preparedness strategy for crisis and war. Governing mayor Eirik Lae Solberg says residents are expected to handle their own emergency preparedness, so keep the city's paper brochure handy.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/forbereder-oslo-pa-krise-og-krig-folk-ma-klare-seg-selv-1536896"
+          }
+        ]
+      },
+      {
+        "emoji": "🚇",
+        "text": "Ruter's trial of all-night T-bane on lines 2 and 3 (nights to Sunday) ran from 16 November to 28 December and has now ended. Ruter is asking for feedback.",
+        "sources": [
+          {
+            "label": "Ruter",
+            "url": "https://ruter.no/nyheter/teste-nattapen-t-bane"
+          }
+        ]
+      },
+      {
+        "emoji": "🧒",
+        "text": "Aftenposten reports that many children left after-school care (AKS) once the city started charging for the oldest pupils.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/R1yqAr/byraadet-innfoerte-betaling-for-de-eldste-aks-barna-da-forsvant-mange-barn"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "❄️",
+        "text": "A yellow warning for blowing snow in the mountains lasts until Tuesday afternoon. Fv51 over Valdresflye was closed overnight, and convoy driving was in place on Rv7 Hardangervidda, E134 Haukeli, Fv50 Sognefjell and Rv13 Vikafjell, so check road status before heading west.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/pMpRnX/snoefokk-i-fjellet-kolonnekjoering-og-stengte-veier"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland in Spikersuppa and the Christmas atmosphere at Bærums Verk are both still on and free to visit.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/your-oslo/on-a-budget/free-events"
+          }
+        ]
+      },
+      {
+        "emoji": "🎆",
+        "text": "New Year's Eve is Thursday: Oslo Explore reports there's no official city fireworks show, so head up Ekeberg or St. Hanshaugen to watch the private ones. The T-bane and trams run an hour later than usual that night.",
+        "sources": [
+          {
+            "label": "Oslo Explore",
+            "url": "https://osloexplore.com/blog/new-years-eve-in-oslo"
+          },
+          {
+            "label": "Vårt Oslo",
+            "url": "https://www.vartoslo.no/buss-jul-julaften/t-bane-buss-og-trikk-noen-linjer-gar-en-gang-i-timen/1378465"
+          }
+        ]
+      },
+      {
+        "emoji": "🎧",
+        "text": "Romjulsfestivalen: Bigup x Skankin Oslo take over both floors at Jaeger on Wednesday 30 December from 22:00 for drum & bass and jungle (ticketed).",
+        "sources": [
+          {
+            "label": "Tickster",
+            "url": "https://www.tickster.com/no/nb/events/69bkdgy7zw5awpu/2026-12-30/romjulsfestivalen-x-bigup-x-skankin-oslo"
+          }
+        ]
+      }
+    ]
+  }
+}
