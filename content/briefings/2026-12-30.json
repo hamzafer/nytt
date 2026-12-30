@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-30",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "🇨🇺",
+        "text": "Norway's foreign ministry (UD) has reinstated its advice against all travel to Cuba after the US strikes on targets in Havana.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/i/mM1oe0"
+          }
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "text": "Centre Party's Emilie Enger Mehl says becoming a minister in an FrP-led government isn't on the table for her.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/dJmVXo/mehl-ser-ikke-frp-regjering-som-aktuelt"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "Electric cars alone have already beaten last year's overall new-car record, with 179,791 new EVs registered so far this year.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/9BE7A9/elbilene-alene-slo-fjoraarets-nybilrekord"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🏠",
+        "text": "A batch of new laws and regulations kicks in on 1 January, including new tax rules for inheriting a house or cabin. Worth a skim if that applies to you.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/oM6o8m/arve-hus-eller-hytte-nye-lover-og-regler-fra-1-januar"
+          }
+        ]
+      },
+      {
+        "emoji": "💸",
+        "text": "A new survey shows more people fear higher prices and interest rates in 2027, and more expect power bills to squeeze their budget.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/Oy3xbO/undersoekelse-flere-frykter-hoeyere-priser-og-oekte-renter"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚇",
+        "text": "Romjul timetable runs through today: T-bane lines 2 and 3 every 15 min, line 1 only Frognerseteren–Helsfyr, trams every 15 min in the daytime. On New Year's night, T-bane and trams run one hour later than usual.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/buss-jul-julaften/t-bane-buss-og-trikk-noen-linjer-gar-en-gang-i-timen/1378465"
+          }
+        ]
+      },
+      {
+        "emoji": "🎒",
+        "text": "After the city started charging for part-time AKS (after-school) places for the oldest pupils, which used to be free, many children dropped out.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/oslo/i/R1yqAr/byraadet-innfoerte-betaling-for-de-eldste-aks-barna-da-forsvant-mange-barn"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "❄️",
+        "text": "Yellow warning for snow in Østlandet on New Year's Eve (Thu 31 Dec), with 10–20 cm expected in parts of the region.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/slik-blir-veret-nyttarsaftan-1537060"
+          }
+        ]
+      },
+      {
+        "emoji": "🧒",
+        "text": "The kindergarten strike continues into the new year: three weeks in, another meeting ended without agreement.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/pMpy7V/barnehagestreiken-ingen-enighet-etter-moete"
+          }
+        ]
+      },
+      {
+        "emoji": "🌶️",
+        "text": "Whole pink peppercorns and pepper blends containing them are being recalled as possibly toxic. If you've used them in a pepper grinder, throw the grinder away.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/KLpVby/hel-rosepepper-tilbakekallet-fra-carl-heftye"
+          }
+        ]
+      },
+      {
+        "emoji": "🎆",
+        "text": "Private fireworks are only allowed 18:00–02:00 on New Year's night, and are banned inside Ring 2 and around the wooden houses at Kampen and Vålerenga. Police already had to stop someone setting them off early on Grünerløkka.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/bydel-gruenerlokka-fyrverkeri-gruenerlokka/mann-sto-i-bakgard-pa-gruenerlokka-og-skjot-opp-fyrverkeri-midt-i-romjula/1382168"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🎇",
+        "text": "There's no city fireworks show this year: Oslo rings in 2027 with private fireworks only, so pick a viewpoint outside the centre for midnight. Snow could dampen things.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/audun-borg-brannvernforeningen-direktoratet-for-samfunnssikkerhet-og-beredskap/alt-du-ma-vite-for-nyttarsaften-i-oslo-her-ser-du-fyrverkeriet-best-og-her-er-det-forbudt-a-skyte-opp-1/1381674"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Early January picks: Consortium Vocale closes the Christmas season at Oslo Cathedral (6 Jan, 19:00), and Jazz på Nasj with Trygve Seim, Mats Eilertsen and Jacob Young plays the National Museum's Nasjonalgalleriet (9 Jan, 20:00).",
+        "sources": [
+          {
+            "label": "Outhere",
+            "url": "https://www.outhere.guide/events?place=oslo-54e8&date=2027-01"
+          }
+        ]
+      }
+    ]
+  }
+}
