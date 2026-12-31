@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-31",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "King Haakon VIII gives his first New Year's speech tonight at 19:30, followed by a brand-new NRK recording of \"Ja, vi elsker\" with Lise Davidsen and Leif Ove Andsnes.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/kork/ny-versjon-av-ja_-vi-elsker-pa-nyttarsaften-1.18097732"
+          }
+        ]
+      },
+      {
+        "emoji": "💰",
+        "text": "Jens Stoltenberg is opening the door to spending more than the 3% oil-fund fiscal rule allows in bad times.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/qOR58L/jens-stoltenberg-aapner-for-aa-bryte-handlingsregelen"
+          }
+        ]
+      },
+      {
+        "emoji": "🚓",
+        "text": "From New Year it's written into law that police carry guns as the main rule (they've been generally armed since July 2025); the rules for when guns may be used don't change.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/nLwzKa/generell-bevaepning-av-politiet-lovfestes-fra-nyttaar"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💸",
+        "text": "Most workers pay a bit less tax from January: on a 600,000 kr salary that's about 3,350 kr less a year, and the national insurance contribution drops from 7.6% to 7.5%.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      },
+      {
+        "emoji": "⚡",
+        "text": "Have Norgespris? It expires today and must be ordered again: new orders open 5 Jan via Elhub, and ordering by 20 Jan keeps the price from New Year. Norgespris rises from 50 to 56.25 øre/kWh, and Elvia grid rent goes up about 1,200 kr a year.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      },
+      {
+        "emoji": "🛂",
+        "text": "Passports get pricier: 980 kr for 16+ (up from 840) and 590 kr for under-16s; alcohol, tobacco and sugar taxes also rise about 2.7%, while diesel drops about 91 øre/litre and petrol rises about 25 øre.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "The VAT-free limit on new EVs is halved to 150,000 kr from 1 Jan, and the registration date (not the purchase date) decides which rule applies.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🎆",
+        "text": "No municipal fireworks show in Oslo this year. Private fireworks are allowed only outside Ring 2 from 18:00 to 02:00; they're totally banned inside Ring 2 and in the wooden-house areas of Vålerenga and Kampen, and sky lanterns are not allowed.",
+        "sources": [
+          {
+            "label": "Oslo kommune",
+            "url": "https://aktuelt.oslo.kommune.no/hva-gjelder-for-fyrverkeri-i-oslo-pa-nyttarsaften"
+          }
+        ]
+      },
+      {
+        "emoji": "💎",
+        "text": "A man has been arrested and remanded for four weeks over the November ram-raid on the Hermès store in central Oslo; the stolen goods, worth over 2 million kr, haven't been found.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "❄️",
+        "text": "Yellow snow warning for Oslo, Akershus and more of Eastern Norway from 10:00 today until 02:00, with 10–20 cm expected, heaviest in the afternoon and evening.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/g30owa/baade-graatt-og-godt-vaer-paa-aarets-siste-dag-her-faar-du-sett-fyrverkeriet"
+          }
+        ]
+      },
+      {
+        "emoji": "🚌",
+        "text": "Ruter asks everyone travelling tonight to allow extra time and check the journey planner; it has added extra staff.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/okonomi/i/8PBg6Q/snoevarsel-for-oestlandet-ruter-ber-reisende-beregne-ekstra-tid"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "🌫️",
+        "text": "Fireworks watching: Eastern Norway looks grey with low clouds that may hide the rockets, so a spot with a view of a nearby neighbourhood may beat a hilltop panorama.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/g30owa/baade-graatt-og-godt-vaer-paa-aarets-siste-dag-her-faar-du-sett-fyrverkeriet"
+          }
+        ]
+      },
+      {
+        "emoji": "🎻",
+        "text": "Coming up: the Oslo Philharmonic's New Year concert at Oslo Konserthus on 7 Jan at 19:00 (ticketed).",
+        "sources": [
+          {
+            "label": "Oslo Konserthus",
+            "url": "https://oslokonserthus.no/program/oslo-filharmonien-nytt%C3%A5rskonsert-12"
+          }
+        ]
+      }
+    ]
+  }
+}
