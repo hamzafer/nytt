@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "👑",
+        "text": "King Haakon VIII gave his first New Year's speech as king, built around gratitude after a tough year for the royal family, including King Harald V's death on 28 August and Queen Mette-Marit's lung transplant in June.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/nyttarstale-om-takksemd-1537336"
+          }
+        ]
+      },
+      {
+        "emoji": "🇪🇺",
+        "text": "Norway takes over leadership of the OSCE from today, with Foreign Minister Espen Barth Eide as its political chair for 2027. Both Russia and Ukraine are members.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337"
+          }
+        ]
+      },
+      {
+        "emoji": "🎆",
+        "text": "Rowdy New Year's Eve: police were called out across the country over reckless fireworks, and in Bodø the public display rained down on spectators, which the organiser blames on a faulty shell.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/i/Oy3w5E/fyrverkeritroebbel-flere-steder-i-landet"
+          },
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-kom-i-sinnssyk-fart-1537341"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "💸",
+        "text": "Most workers pay slightly less tax from today: on a 600,000 kr salary it's about 3,350 kr less a year, and the national insurance contribution (trygdeavgift) drops from 7.6% to 7.5%.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      },
+      {
+        "emoji": "⚡",
+        "text": "If you're on Norgespris, you must re-order it: the old agreement ended 31 Dec, and you can order again via Elhub from 5 January. Order by 20 January to get the price from New Year's Day. The price rises to 56.25 øre/kWh incl. VAT, and Elvia's grid fee goes up by about 1,200 kr a year.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      },
+      {
+        "emoji": "🚗",
+        "text": "The VAT-free threshold for new EVs is halved to 150,000 kr, so a car over 300,000 kr costs about 37,500 kr more. Diesel drops about 91 øre/litre and petrol rises about 25 øre.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      },
+      {
+        "emoji": "🛂",
+        "text": "A passport now costs 980 kr (16+) or 590 kr (under 16). Taxes on alcohol, tobacco and sugar go up about 2.7%, and eight municipalities, including Tromsø, add a 3% tourist tax on overnight stays.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚌",
+        "text": "Snow caused chaos on New Year's Eve: several buses got stuck in the slush, blocking trams behind them, and the worst delays were in the inner city around Nationaltheatret. Ruter put chains on buses to get them moving again.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/snotrobbel-pa-ostlandet-1537327"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "❄️",
+        "text": "The yellow snow warning for Oslo and Østlandet was extended until 09:00 this morning, with 10–20 cm expected. Roads may be slippery and public transport delayed, so allow extra time and check the Ruter app.",
+        "sources": [
+          {
+            "label": "Vårt Oslo",
+            "url": "https://www.vartoslo.no/gult-farevarsel-kjoreforhold-kollektivtrafikk/farevarselet-for-oslo-utvidet-utfordrende/1383017"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "⛸️",
+        "text": "Spikersuppa's skating rink between Stortinget and Nationaltheatret is free and open every day this winter. Skate rental is about 200 kr.",
+        "sources": [
+          {
+            "label": "VisitOSLO",
+            "url": "https://www.visitoslo.com/no/attraksjon/spikersuppa-sk-ytebane"
+          },
+          {
+            "label": "Teaterfabrikken",
+            "url": "https://teaterfabrikken.no/oslo/skoyter-i-oslo/"
+          }
+        ]
+      },
+      {
+        "emoji": "🎄",
+        "text": "Jul i Vinterland at Spikersuppa has its season finale on 1–3 January from 12:00, open until 20:00 today and Saturday.",
+        "sources": [
+          {
+            "label": "Hva skjer i Oslo",
+            "url": "https://www.hvaskjerioslo.net/hva-skjer-i-oslo-kalender-kulturkalender-arrangementskalender-events-billetter/2025/4/29/festivaler-i-oslo"
+          }
+        ]
+      },
+      {
+        "emoji": "🛷",
+        "text": "Fresh snow means it's sledding weather: Korketrekkeren is the classic Oslo run, and mornings are the best time to go.",
+        "sources": [
+          {
+            "label": "Oslo Explore",
+            "url": "https://osloexplore.com/blog/things-to-do-in-oslo-in-january"
+          }
+        ]
+      },
+      {
+        "emoji": "🎺",
+        "text": "Weekend picks: Teknisk Museum has a weekend programme on 2–3 January, and jazz trumpeter Nils Petter Molvær plays Parkteatret on Sunday 3 January.",
+        "sources": [
+          {
+            "label": "Kulby",
+            "url": "https://kulby.no/oslo/i-helgen"
+          },
+          {
+            "label": "Shazam",
+            "url": "https://www.shazam.com/events/oslo-norway"
+          }
+        ]
+      }
+    ]
+  }
+}
