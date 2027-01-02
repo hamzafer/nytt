@@ -1,0 +1,145 @@
+{
+  "date": "2027-01-02",
+  "sections": {
+    "big-news": [
+      {
+        "emoji": "💥",
+        "text": "The US and Israel launched a large attack on Iran overnight, aimed at its nuclear and military capabilities, and Iran has fired missiles back at Israel. Trump says the attacks are \"far from over\", and airspace over both Iran and Israel is closed, so expect disruption if you're flying to or via the Middle East.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395"
+          }
+        ]
+      },
+      {
+        "emoji": "🏥",
+        "text": "PM Jonas Gahr Støre's New Year's speech focused on the health service, and he wants people to stop calling the ageing population the \"elder wave\" (eldrebølgen).",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385"
+          }
+        ]
+      },
+      {
+        "emoji": "🗣️",
+        "text": "FrP leader Sylvi Listhaug criticised the speech for saying \"not a word\" about immigration and integration.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/norge/politikk/i/r8W0AK/listhaug-om-nyttaarstalen-ikke-et-ord-om-innvandring-og-integrering"
+          }
+        ]
+      },
+      {
+        "emoji": "🇺🇦",
+        "text": "Zelenskyy says he spoke with Støre and thanked Norway for standing with Ukraine through 2026.",
+        "sources": [
+          {
+            "label": "Aftenposten",
+            "url": "https://www.aftenposten.no/verden/i/4Ez5Pa/zelenskyj-takker-norge-for-stoetten"
+          }
+        ]
+      },
+      {
+        "emoji": "🦌",
+        "text": "In her New Year's speech, Sámi Parliament president Silje Karine Muotka set a goal of 50,000 more Sámi speakers within 100 years, and also remembered King Harald.",
+        "sources": [
+          {
+            "label": "NRK",
+            "url": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-50000-flere-samisktalende-1537080"
+          }
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "emoji": "🛋️",
+        "text": "New US tariffs kicked in on Jan 1: kitchen cabinets and bathroom fittings go from 25% to 50%, some upholstered furniture goes to 30%, and refined copper goes from 0 to 15%. Norway's general 12.5% US tariff doesn't stack on top of these.",
+        "sources": [
+          {
+            "label": "E24",
+            "url": "https://e24.no/internasjonal-oekonomi/i/g30gK9/trump-varsler-nye-tollsatser-dette-gjelder-for-biler-moebler-og"
+          }
+        ]
+      }
+    ],
+    "oslo": [
+      {
+        "emoji": "🚒",
+        "text": "Oslo police had a busy New Year's night, with callouts including a balcony fire at Furuset and a fight near City Hall.",
+        "sources": [
+          {
+            "label": "VårtOslo",
+            "url": "https://www.vartoslo.no/harald-johannesen-nyttarsaften-oslo-politidistrikt/brann-og-slagsmal-dette-matte-oslopolitiet-rykke-ut-til-pa-nyttarsnatten/1383146"
+          }
+        ]
+      },
+      {
+        "emoji": "🚇",
+        "text": "Plan ahead for 2027: the February T-bane closure is cancelled, the Easter closure moves to Mar 23–26, and the last closure is Oct 7–10.",
+        "sources": [
+          {
+            "label": "Sporveien",
+            "url": "https://www.sporveien.no/nyheter-og-media/alle-nyheter-og-pressemeldinger/oppdaterte-datoer-for-test-av-t-banens-nye-signalsystem-i-2027/"
+          }
+        ]
+      }
+    ],
+    "be-aware": [
+      {
+        "emoji": "🔓",
+        "text": "Fertility clinic Klinikk Hausken was hit by ransomware over the holidays, and hackers got hold of sensitive personal data and are demanding $500,000. The clinic says its patient records system wasn't hacked and it's notifying affected customers.",
+        "sources": [
+          {
+            "label": "VG",
+            "url": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie"
+          }
+        ]
+      }
+    ],
+    "fun-and-free": [
+      {
+        "emoji": "⭐",
+        "text": "Top pick: 🎷 Frank Znort Quartet plays a free show at BLÅ on Sunday at 16:00.",
+        "sources": [
+          {
+            "label": "Kulby",
+            "url": "https://kulby.no/oslo/i-helgen"
+          }
+        ]
+      },
+      {
+        "emoji": "🎧",
+        "text": "There's free drum and bass at MIR tonight (Saturday) from 20:00.",
+        "sources": [
+          {
+            "label": "Kulby",
+            "url": "https://kulby.no/oslo/i-helgen"
+          }
+        ]
+      },
+      {
+        "emoji": "🎶",
+        "text": "Vaterland has a free New Year's mass (Nyttårsmesse) concert on Sunday at 13:00.",
+        "sources": [
+          {
+            "label": "Kulby",
+            "url": "https://kulby.no/oslo/i-helgen"
+          }
+        ]
+      },
+      {
+        "emoji": "🎨",
+        "text": "Sentralen runs a free kids' workshop (Barnas Verksted) at 11:00 on both Saturday and Sunday.",
+        "sources": [
+          {
+            "label": "Kulby",
+            "url": "https://kulby.no/oslo/i-helgen"
+          }
+        ]
+      }
+    ]
+  }
+}
